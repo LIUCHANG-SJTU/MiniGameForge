@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: merge and deployment conserve units and costs
+ok 1 - merge and deployment conserve units and costs
+  ---
+  duration_ms: 1.147593
+  type: 'test'
+  ...
+# Subtest: summon cost, bounds, full bench
+ok 2 - summon cost, bounds, full bench
+  ---
+  duration_ms: 0.25181
+  type: 'test'
+  ...
+# Subtest: battle forbids board changes
+ok 3 - battle forbids board changes
+  ---
+  duration_ms: 0.232981
+  type: 'test'
+  ...
+# Subtest: ad reward idempotent, no reward on cancellation
+ok 4 - ad reward idempotent, no reward on cancellation
+  ---
+  duration_ms: 0.176426
+  type: 'test'
+  ...
+# Subtest: failed run can be restarted free; revive only once
+ok 5 - failed run can be restarted free; revive only once
+  ---
+  duration_ms: 0.127623
+  type: 'test'
+  ...
+# Subtest: save restore and invalid save rejection
+ok 6 - save restore and invalid save rejection
+  ---
+  duration_ms: 2.129124
+  type: 'test'
+  ...
+# Subtest: no-ad clear map 1
+ok 7 - no-ad clear map 1
+  ---
+  duration_ms: 9.342332
+  type: 'test'
+  ...
+# Subtest: no-ad clear map 2
+ok 8 - no-ad clear map 2
+  ---
+  duration_ms: 8.28767
+  type: 'test'
+  ...
+# Subtest: no-ad clear map 3
+ok 9 - no-ad clear map 3
+  ---
+  duration_ms: 8.783338
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 88.7737

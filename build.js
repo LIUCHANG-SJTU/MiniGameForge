@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path');const root=__dirname;const read=p=>fs.readFileSync(path.join(root,p),'utf8');let h=read('src/template.html').replace('/*CORE*/',()=>read('src/core.js')).replace('/*UI*/',()=>read('src/ui.js'));fs.writeFileSync(path.join(root,'index.html'),h);console.log('Built index.html');
