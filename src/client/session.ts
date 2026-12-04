@@ -6,7 +6,8 @@ import type { Rewards } from '../platform/rewards';
 
 type Panel = 'maps' | 'guide' | 'pause' | 'ad' | 'result' | null;
 export type AnalyticsEvent = { event: string; time: number; stage: number; wave: number; detail?: string };
-type VisualEffect = Effect & { life: number };
+type VisualEffect = Effect & { life: number; max: number };
+const EFFECT_LIFE: Record<Effect['kind'], number> = { shot: 0.18, hit: 0.6, pop: 0.55, leak: 0.45 };
 export type Sound = 'tap' | 'merge' | 'win' | 'lose';
 
 const KEY = 'catguard-v1';
@@ -112,7 +113,9 @@ export class Session {
       this.accumulator -= RULES.step;
     }
     if (this.state.fx.length) {
-      this.effects = this.effects.concat(this.state.fx.map(effect => ({ ...effect, life: 0.24 }))).slice(-45);
+      this.effects = this.effects.concat(this.state.fx.map(effect => ({
+        ...effect, life: EFFECT_LIFE[effect.kind], max: EFFECT_LIFE[effect.kind],
+      }))).slice(-80);
       this.state.fx = [];
     }
     const outcome = this.state.phase as Phase;
