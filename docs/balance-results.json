@@ -1,0 +1,818 @@
+{
+  "seedFirst": 1001,
+  "seedLast": 1128,
+  "ads": "off",
+  "simulationRuns": 1152,
+  "summaries": [
+    {
+      "stage": "风铃草原",
+      "strategy": "opening_only",
+      "runs": 128,
+      "wins": 128,
+      "meanFinalHearts": 1,
+      "meanMerges": 0,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 130,
+          "meanSeconds": 9.6
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 184,
+          "meanSeconds": 12.05
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 247,
+          "meanSeconds": 12
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 319,
+          "meanSeconds": 13.25
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 409,
+          "meanSeconds": 19.35
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 499,
+          "meanSeconds": 17.7
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 598,
+          "meanSeconds": 18.3
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 706,
+          "meanSeconds": 20.3
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9,
+          "meanCoins": 820,
+          "meanSeconds": 23.45
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 1,
+          "meanCoins": 928,
+          "meanSeconds": 24.65
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "occasional_merge",
+      "runs": 128,
+      "wins": 128,
+      "meanFinalHearts": 10,
+      "meanMerges": 13.85,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 90,
+          "meanSeconds": 9.6
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 104,
+          "meanSeconds": 11.02
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 127,
+          "meanSeconds": 11.2
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 159,
+          "meanSeconds": 13.05
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 209,
+          "meanSeconds": 18.41
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 259,
+          "meanSeconds": 17.05
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 318,
+          "meanSeconds": 14.96
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 386,
+          "meanSeconds": 14.19
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 463,
+          "meanSeconds": 15.43
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 558,
+          "meanSeconds": 19.28
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "merge_and_recruit",
+      "runs": 128,
+      "wins": 128,
+      "meanFinalHearts": 10,
+      "meanMerges": 30.1,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 50,
+          "meanSeconds": 7.75
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 64,
+          "meanSeconds": 9.99
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 67,
+          "meanSeconds": 11.2
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 79,
+          "meanSeconds": 11.99
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 109,
+          "meanSeconds": 15.7
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 99,
+          "meanSeconds": 14.75
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 118,
+          "meanSeconds": 13.9
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 123.69,
+          "meanSeconds": 14.19
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 126.75,
+          "meanSeconds": 15.32
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 146.53,
+          "meanSeconds": 19.74
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "opening_only",
+      "runs": 128,
+      "wins": 0,
+      "meanFinalHearts": 0,
+      "meanMerges": 0,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 130,
+          "meanSeconds": 9.65
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 184,
+          "meanSeconds": 12.15
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 247,
+          "meanSeconds": 11.75
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 319,
+          "meanSeconds": 13.9
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 409,
+          "meanSeconds": 23.05
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 499,
+          "meanSeconds": 19.05
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9,
+          "meanCoins": 595,
+          "meanSeconds": 22.15
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 2,
+          "meanCoins": 682,
+          "meanSeconds": 22
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 0,
+          "meanHearts": 0,
+          "meanCoins": 715,
+          "meanSeconds": 16.5
+        },
+        {
+          "wave": 10,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanCoins": null,
+          "meanSeconds": null
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "occasional_merge",
+      "runs": 128,
+      "wins": 128,
+      "meanFinalHearts": 10,
+      "meanMerges": 13.85,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 90,
+          "meanSeconds": 9.65
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 104,
+          "meanSeconds": 11.4
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 127,
+          "meanSeconds": 11.1
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 159,
+          "meanSeconds": 13.3
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 209,
+          "meanSeconds": 20.63
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 259,
+          "meanSeconds": 17.3
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 318,
+          "meanSeconds": 15.55
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 386,
+          "meanSeconds": 15.11
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 463,
+          "meanSeconds": 16.98
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 558,
+          "meanSeconds": 20.68
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "merge_and_recruit",
+      "runs": 128,
+      "wins": 128,
+      "meanFinalHearts": 10,
+      "meanMerges": 30.1,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 50,
+          "meanSeconds": 8.7
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 64,
+          "meanSeconds": 10.98
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 67,
+          "meanSeconds": 11.1
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 79,
+          "meanSeconds": 12.61
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 109,
+          "meanSeconds": 16.61
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 99,
+          "meanSeconds": 15.1
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 118,
+          "meanSeconds": 13.85
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 123.69,
+          "meanSeconds": 14.15
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 126.75,
+          "meanSeconds": 15.17
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 146.53,
+          "meanSeconds": 20.62
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "opening_only",
+      "runs": 128,
+      "wins": 0,
+      "meanFinalHearts": 0,
+      "meanMerges": 0,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 130,
+          "meanSeconds": 10.25
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 184,
+          "meanSeconds": 12.55
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 247,
+          "meanSeconds": 12.5
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 319,
+          "meanSeconds": 15.3
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 7,
+          "meanCoins": 397,
+          "meanSeconds": 23.5
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 4,
+          "meanCoins": 478,
+          "meanSeconds": 24.6
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 0,
+          "meanHearts": 0,
+          "meanCoins": 505,
+          "meanSeconds": 16.25
+        },
+        {
+          "wave": 8,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanCoins": null,
+          "meanSeconds": null
+        },
+        {
+          "wave": 9,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanCoins": null,
+          "meanSeconds": null
+        },
+        {
+          "wave": 10,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanCoins": null,
+          "meanSeconds": null
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "occasional_merge",
+      "runs": 128,
+      "wins": 127,
+      "meanFinalHearts": 6.81,
+      "meanMerges": 13.85,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 90,
+          "meanSeconds": 9.6
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 104,
+          "meanSeconds": 11.99
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 127,
+          "meanSeconds": 11.45
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 159,
+          "meanSeconds": 13.68
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 209,
+          "meanSeconds": 21.74
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 259,
+          "meanSeconds": 18.3
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 318,
+          "meanSeconds": 17.74
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.98,
+          "meanCoins": 385.93,
+          "meanSeconds": 18.13
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.88,
+          "meanCoins": 462.65,
+          "meanSeconds": 20.18
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 127,
+          "meanHearts": 6.81,
+          "meanCoins": 545.06,
+          "meanSeconds": 24.27
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "merge_and_recruit",
+      "runs": 128,
+      "wins": 128,
+      "meanFinalHearts": 8.41,
+      "meanMerges": 30.1,
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 50,
+          "meanSeconds": 9.18
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 64,
+          "meanSeconds": 11.34
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 67,
+          "meanSeconds": 12
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 79,
+          "meanSeconds": 12.73
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 109,
+          "meanSeconds": 17.31
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 99,
+          "meanSeconds": 15.45
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 118,
+          "meanSeconds": 14.95
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 123.69,
+          "meanSeconds": 15.4
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanCoins": 126.75,
+          "meanSeconds": 17.14
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 8.41,
+          "meanCoins": 140.16,
+          "meanSeconds": 23.42
+        }
+      ]
+    }
+  ]
+}

@@ -1,33 +1,42 @@
-# 猫猫守卫战 · CatGuard V0.1
+# 猫猫守卫战 · CatGuard V0.2
 
-原创轻量二合塔防，第一版 HTML5 试玩产品。目标是验证核心玩法与 IAA 商业闭环的技术可行性，而非宣称已经具备商业上线资格。
+原创竖屏二合塔防。合成同类同级猫咪，在三条路线布阵，守完每张地图的 10 波敌人。三张地图共 30 波，五种猫咪各三级。击败首领和释放敌人会影响金币与家园生命，布偶猫可以为相邻队友提供攻击增益。
 
-## 直接玩
+## 试玩与构建
 
-双击 `index.html`，用 Chrome 或 Edge 打开。无需安装依赖、无需登录、无需联网。若浏览器禁止 file:// 存档，推荐从项目目录运行 `python -m http.server 8000`，用浏览器打开 `http://localhost:8000/`。手机可在同一局域网访问电脑的服务（不要公开暴露测试服务器）。iOS Safari、Android 实机尚未验收。
-
-## 玩法
-
-- 开局有 3 只部署猫、3 只候补猫、85 金币与 10 点家园生命。
-- 准备阶段可拖动或点选两个格子：同类同级合成（最高三级）；异类交换；空位移动。每条路建议放至少一只猫。召唤花费 20 金币，五类猫以洗牌袋方式轮换出现。
-- 橘猫单体，蓝猫减速，黑猫穿透，奶牛猫群攻，布偶猫助攻（上下左右相邻队友攻击 +25%）。
-- 三条路径、两排部署位、八个候补位。每张地图 10 波，第 5/10 波有首领。战斗自动进行，支持暂停、1×/2×。胜利解锁下一张地图，失败可免费重开。
-- 模拟广告：准备补给、额外波次奖励、一次失败复活。自愿观看，取消无奖励，无实际广告 SDK、没有真钱或充值。奖励在各对应作用域内最多发放一次。
-- 保存进度和设置至本地存储；菜单可导出本机测试事件 JSON（不含账号和联网遥测）。
-
-## 工程
-
-`src/core.js` 引擎无关规则；`src/ui.js` Web 渲染、触控、音效、本地存储及模拟广告；`src/template.html` HTML/CSS；`build.js` 将三者打包成单文件 `index.html`。全部角色 SVG、环境画面 Canvas 和音效 WebAudio 由本项目代码绘制/合成，未复制竞品素材。商用前仍需审查名称、素材权利及各依赖许可。
+- **离线试玩**：用 Chrome 或 Edge 打开 `index.html`。用于快速试玩和键盘操作。
+- **LayaAir 试玩**：构建后通过本地静态服务器打开 `dist/laya-preview/index.html`。采用真实 LayaAir 3.3.13 引擎。
+- **抖音开发者工具项目**：导入 `dist/laya-douyin/`。这个目录含小游戏入口、官方 LayaAir 字节适配库和本地音效。AppID、真实广告、官方工具和真机验收状态见[提审清单](docs/DOUYIN.md)。
+- **平台接口 QA**：`dist/douyin-qa/` 是直连抖音 Canvas 接口的调试包，用于定位平台和引擎之间的差异。
 
 ```bash
-node build.js
-node --test tests/core.test.js
-# 可选：具备 Python + Playwright + Chromium 的环境
-python tests/browser_smoke.py
+npm ci
+npm run typecheck
+npm test
+npm run simulate -- docs/balance-results.json
+npm run build:laya -- /path/to/layaair-release
 ```
 
-浏览器测试脚本使用离线 HTML 注入与本地存储 shim，这是由于测试环境限制 URL 导航。它验证序列化恢复与 UI 交互，但不是实机原生 localStorage 验收。脚本默认 `/usr/bin/chromium`，其他环境需指定可用 Chromium 路径。
+LayaAir 构建以 [LayaAir 3.3.13 官方引擎库 ZIP](https://github.com/layabox/LayaAir/releases/tag/v3.3.13) 为输入。解压到一个目录，并将该标签下的 [LICENSE](https://github.com/layabox/LayaAir/blob/v3.3.13/LICENSE) 放在同一目录。交付包已包含构建产物，打开试玩或向抖音开发者工具导入时可直接使用对应目录。Node.js 22 或更新版本用于重建。
 
-## 交付边界
+```bash
+# 安装 Python Playwright 并准备可运行的 Chromium 后执行
+CHROMIUM_PATH=/path/to/chromium python tests/browser_smoke.py
+CHROMIUM_PATH=/path/to/chromium python tests/platform_browser.py
+```
 
-V0.1 已实现浏览器可玩闭环和广告模拟，未实现抖音客户端构建、真实广告/登录/云存档、真实数据上报、内容审核和资质备案。尚无真实玩家反馈，不承诺收益或商业转化。下一步请让 Codex 按 `CODEX_TASK.md` 继续，并保留本版本作为基线。
+## 项目内容
+
+| 位置 | 内容 |
+| --- | --- |
+| `src/game/` | TypeScript 规则、数值配置、存档校验 |
+| `src/client/` | 平台无关的画面、触控、流程与存档 |
+| `src/platform/` | 抖音存储、可选激励视频、声音及统计适配 |
+| `platform/laya/` | LayaAir 渲染、构建与抖音入口 |
+| `platform/douyin/` | Canvas QA、广告及数据开关 |
+| `simulations/` | 固定种子、三类玩法策略与逐波数值报告 |
+| `production/iaa.js` | IAA 收入情景与后台结算复算 |
+| `skills/` | 项目已有的拆解和 IAA 方法 |
+| `docs/` | 玩法简报、测试证据、许可和提审状态 |
+
+V0.1 由 Git 标签 `v0.1.0` 保留，V0.2 继续读取其已有存档。[设计与开源选型](docs/DESIGN.md) · [V0.2 验收](docs/QA-V02.md) · [变更日志](CHANGELOG.md) · [资源许可](docs/ASSETS.md)

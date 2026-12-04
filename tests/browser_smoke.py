@@ -22,7 +22,9 @@ with sync_playwright() as p:
     page.locator('#prep').tap();page.get_by_text('模拟完整观看（2秒）',exact=True).tap();page.wait_for_timeout(2250);assert page.locator('#coins').inner_text()=='85';assert page.locator('#prep').is_disabled()
     store=page.evaluate('window.__store');page.close();page=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True,device_scale_factor=1);page.on('pageerror',lambda e:errors.append(str(e)));load(page,store);assert 'Lv.2' in page.locator('#f3').get_attribute('aria-label');assert page.locator('#coins').inner_text()=='85'
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-    page.screenshot(path=str(ROOT/'docs'/'preview-mobile.png'),full_page=True)
+    evidence=Path(os.getenv('CATGUARD_EVIDENCE',ROOT/'dist'/'evidence'))
+    evidence.mkdir(parents=True,exist_ok=True)
+    page.screenshot(path=str(evidence/'html-mobile.png'),full_page=True)
     page.locator('#speed').tap();page.locator('#action').tap();page.wait_for_timeout(500)
     assert '战斗进行中' in page.locator('#battleTag').inner_text()
     page.locator('#action').tap();assert page.get_by_text('战斗暂停').is_visible();page.get_by_text('继续战斗',exact=True).tap()
