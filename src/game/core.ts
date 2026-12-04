@@ -1,4 +1,4 @@
-export { TYPES, STAGES, waveReward } from './config';
+export { TYPES, STAGES, RULES, waveReward } from './config';
 import { RULES, STAGES, TYPES, waveReward } from './config';
 
 export const COST = RULES.summonCost;

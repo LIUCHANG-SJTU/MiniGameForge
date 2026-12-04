@@ -7,9 +7,9 @@ export const TYPES = [
 ] as const;
 
 export const STAGES = [
-  { name: '风铃草原', hp: 1, speed: 1, color: '#b7d9a1' },
-  { name: '月光花园', hp: 1.28, speed: 1.08, color: '#a4c7b8' },
-  { name: '星星山谷', hp: 1.7, speed: 1.16, color: '#a9c1d9' },
+  { name: '风铃草原', hp: 1.2, speed: 1, color: '#b7d9a1' },
+  { name: '月光花园', hp: 1.5, speed: 1.08, color: '#a4c7b8' },
+  { name: '星星山谷', hp: 1.9, speed: 1.16, color: '#a9c1d9' },
 ] as const;
 
 export const RULES = {
