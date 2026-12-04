@@ -16,6 +16,7 @@ SKILLS_DIR = ROOT / ".claude" / "skills"
 EXPECTED = {
     "studio-sprint", "game-teardown", "game-design", "game-balance",
     "game-feel", "game-qa", "iaa-analytics", "douyin-release",
+    "game-art-direction", "mobile-game-ui", "game-performance", "playtest-research",
 }
 
 
@@ -46,7 +47,41 @@ def check_skill(path: Path) -> list[str]:
     return problems
 
 
+def self_test() -> int:
+    """Reverse tests: the checker must reject malformed skill directories."""
+    import tempfile
+    bad_cases = {
+        "no-frontmatter": "no frontmatter here\n# Workflow\n# Extra\n",
+        "name-mismatch": "---\nname: other\ndescription: a description long enough\n---\n# Workflow\n# Extra\n",
+        "no-description": "---\nname: x\n---\n# Workflow\n# Extra\n",
+        "thin-body": "---\nname: thin\ndescription: a description long enough\n---\njust text\n",
+        "missing-skill-md": None,
+    }
+    failures = 0
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        for name, body in bad_cases.items():
+            directory = root / name
+            directory.mkdir()
+            if body is not None:
+                (directory / "SKILL.md").write_text(body, encoding="utf-8")
+            problems = []
+            skill_md = directory / "SKILL.md"
+            if not skill_md.exists():
+                problems = ["SKILL.md missing"]
+            else:
+                problems = check_skill(skill_md)
+            if problems:
+                print(f"PASS self-test {name}: detected ({problems[0]})")
+            else:
+                print(f"FAIL self-test {name}: bad skill not detected")
+                failures += 1
+    return 1 if failures else 0
+
+
 def main() -> int:
+    if "--self-test" in sys.argv:
+        return self_test()
     if not SKILLS_DIR.is_dir():
         print(f"FAIL skills dir missing: {SKILLS_DIR}")
         return 1

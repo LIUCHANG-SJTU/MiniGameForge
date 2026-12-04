@@ -37,8 +37,12 @@ npm run build:laya    # LayaAir 构建需官方引擎 ZIP 路径
 | studio-sprint | 版本迭代总控、分支纪律、Phase 0-4 流程 |
 | game-design | 玩法设计：角色、技能、关卡、引导 |
 | game-balance | 数值模拟、难度曲线、种子纪律 |
-| game-feel | 手感反馈（不改模拟结果） |
+| game-feel | 手感反馈（不改模拟结果，确定性硬边界） |
 | game-qa | 测试矩阵、验收纪律、存档兼容 |
+| game-art-direction | 原创美术规范与素材一致性 |
+| mobile-game-ui | 竖屏 UI、三视口、触控 |
+| game-performance | 性能预算与测量纪律 |
+| playtest-research | 真人试玩研究与行为观察 |
 | iaa-analytics | 广告合规、埋点、变现分析 |
 | douyin-release | 平台适配、验收阶梯、提审 |
 | game-teardown | 竞品拆解方法 |
