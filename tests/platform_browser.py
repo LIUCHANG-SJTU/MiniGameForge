@@ -86,12 +86,17 @@ try:
         ])
         for client in os.getenv('CATGUARD_QA_CLIENTS', 'native,laya,laya-douyin').split(','):
             page = browser.new_page(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True)
+            # The synthetic harness pages have no favicon; browsers still request
+            # one and the 404 console error would fail the run.
+            page.route('**/favicon.ico', lambda route: route.fulfill(status=200, body='', content_type='image/x-icon'))
             errors = []
             page.on('pageerror', lambda error: errors.append(str(error)))
             def console(message):
                 if message.type == 'error':
-                    errors.append(message.text)
-                    print(client, 'console:', message.text, flush=True)
+                    location = message.location or {}
+                    detail = f" ({location.get('url')}" + (f":{location.get('lineNumber')}" if location.get('lineNumber') is not None else '') + ')'
+                    errors.append(message.text + detail)
+                    print(client, 'console:', message.text, detail, flush=True)
             page.on('console', console)
             if client == 'native':
                 page.route('**/dist/douyin-qa/harness.html', lambda route: route.fulfill(content_type='text/html', body=NATIVE_PAGE))
@@ -142,7 +147,10 @@ function require(path) {
             page.screenshot(path=str(EVIDENCE / f'{client}-landscape.png'))
             page.set_viewport_size({'width': 320, 'height': 568})
             page.wait_for_function("document.querySelector('canvas').width > 0 && innerWidth === 320")
-            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            # Laya resizes its canvas asynchronously: one frame can transiently
+            # exceed the viewport before the engine settles. Assert the settled
+            # layout, not the transition frame.
+            page.wait_for_function("document.documentElement.scrollWidth <= innerWidth", timeout=3000)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             assert not errors, errors
             page.close()

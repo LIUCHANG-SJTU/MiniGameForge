@@ -1,636 +1,2703 @@
 {
+  "generated": "2026-12-04T11:11:44.441Z",
+  "ads": "off",
   "seedFirst": 1001,
   "seedLast": 1128,
-  "ads": "off",
-  "simulationRuns": 1152,
+  "simulationRuns": 2688,
   "summaries": [
     {
       "stage": "风铃草原",
       "strategy": "opening_only",
       "runs": 128,
-      "wins": 128,
-      "meanFinalHearts": 1,
+      "wins": 0,
+      "winRate": 0,
+      "winRateCi95": [
+        0,
+        2.9
+      ],
+      "meanFinalHearts": 0,
       "meanMerges": 0,
+      "meanSummons": 0,
+      "meanTypeDps": {
+        "橘猫": 25.5,
+        "蓝猫": 3.3,
+        "奶牛猫": 3.5
+      },
       "waves": [
         {
           "wave": 1,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 130,
-          "meanSeconds": 9.6
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 2,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 184,
-          "meanSeconds": 12.05
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 3,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 247,
-          "meanSeconds": 12
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 4,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 319,
-          "meanSeconds": 13.25
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 5,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 409,
-          "meanSeconds": 19.35
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 6,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 499,
-          "meanSeconds": 17.7
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 7,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 598,
-          "meanSeconds": 18.3
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 8,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 706,
-          "meanSeconds": 20.3
-        },
-        {
-          "wave": 9,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 9,
-          "meanCoins": 820,
-          "meanSeconds": 23.45
-        },
-        {
-          "wave": 10,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 1,
-          "meanCoins": 928,
-          "meanSeconds": 24.65
-        }
-      ]
-    },
-    {
-      "stage": "风铃草原",
-      "strategy": "occasional_merge",
-      "runs": 128,
-      "wins": 128,
-      "meanFinalHearts": 10,
-      "meanMerges": 13.85,
-      "waves": [
-        {
-          "wave": 1,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 90,
-          "meanSeconds": 9.6
-        },
-        {
-          "wave": 2,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 104,
-          "meanSeconds": 11.02
-        },
-        {
-          "wave": 3,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 127,
-          "meanSeconds": 11.2
-        },
-        {
-          "wave": 4,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 159,
-          "meanSeconds": 13.05
-        },
-        {
-          "wave": 5,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 209,
-          "meanSeconds": 18.41
-        },
-        {
-          "wave": 6,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 259,
-          "meanSeconds": 17.05
-        },
-        {
-          "wave": 7,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 318,
-          "meanSeconds": 14.96
-        },
-        {
-          "wave": 8,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 386,
-          "meanSeconds": 14.19
-        },
-        {
-          "wave": 9,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 463,
-          "meanSeconds": 15.43
-        },
-        {
-          "wave": 10,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 558,
-          "meanSeconds": 19.28
-        }
-      ]
-    },
-    {
-      "stage": "风铃草原",
-      "strategy": "merge_and_recruit",
-      "runs": 128,
-      "wins": 128,
-      "meanFinalHearts": 10,
-      "meanMerges": 30.1,
-      "waves": [
-        {
-          "wave": 1,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 50,
-          "meanSeconds": 7.75
-        },
-        {
-          "wave": 2,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 64,
-          "meanSeconds": 9.99
-        },
-        {
-          "wave": 3,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 67,
-          "meanSeconds": 11.2
-        },
-        {
-          "wave": 4,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 79,
-          "meanSeconds": 11.99
-        },
-        {
-          "wave": 5,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 109,
-          "meanSeconds": 15.7
-        },
-        {
-          "wave": 6,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 99,
-          "meanSeconds": 14.75
-        },
-        {
-          "wave": 7,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 118,
-          "meanSeconds": 13.9
-        },
-        {
-          "wave": 8,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 123.69,
-          "meanSeconds": 14.19
-        },
-        {
-          "wave": 9,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 126.75,
-          "meanSeconds": 15.32
-        },
-        {
-          "wave": 10,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 146.53,
-          "meanSeconds": 19.74
-        }
-      ]
-    },
-    {
-      "stage": "月光花园",
-      "strategy": "opening_only",
-      "runs": 128,
-      "wins": 0,
-      "meanFinalHearts": 0,
-      "meanMerges": 0,
-      "waves": [
-        {
-          "wave": 1,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 130,
-          "meanSeconds": 9.65
-        },
-        {
-          "wave": 2,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 184,
-          "meanSeconds": 12.15
-        },
-        {
-          "wave": 3,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 247,
-          "meanSeconds": 11.75
-        },
-        {
-          "wave": 4,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 319,
-          "meanSeconds": 13.9
-        },
-        {
-          "wave": 5,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 409,
-          "meanSeconds": 23.05
-        },
-        {
-          "wave": 6,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 499,
-          "meanSeconds": 19.05
-        },
-        {
-          "wave": 7,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 9,
-          "meanCoins": 595,
-          "meanSeconds": 22.15
-        },
-        {
-          "wave": 8,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 2,
-          "meanCoins": 682,
-          "meanSeconds": 22
-        },
-        {
-          "wave": 9,
-          "reached": 128,
-          "survived": 0,
-          "meanHearts": 0,
-          "meanCoins": 715,
-          "meanSeconds": 16.5
-        },
-        {
-          "wave": 10,
-          "reached": 0,
-          "survived": 0,
-          "meanHearts": null,
-          "meanCoins": null,
-          "meanSeconds": null
-        }
-      ]
-    },
-    {
-      "stage": "月光花园",
-      "strategy": "occasional_merge",
-      "runs": 128,
-      "wins": 128,
-      "meanFinalHearts": 10,
-      "meanMerges": 13.85,
-      "waves": [
-        {
-          "wave": 1,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 90,
-          "meanSeconds": 9.65
-        },
-        {
-          "wave": 2,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 104,
-          "meanSeconds": 11.4
-        },
-        {
-          "wave": 3,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 127,
-          "meanSeconds": 11.1
-        },
-        {
-          "wave": 4,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 159,
-          "meanSeconds": 13.3
-        },
-        {
-          "wave": 5,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 209,
-          "meanSeconds": 20.63
-        },
-        {
-          "wave": 6,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 259,
-          "meanSeconds": 17.3
-        },
-        {
-          "wave": 7,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 318,
-          "meanSeconds": 15.55
-        },
-        {
-          "wave": 8,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 386,
-          "meanSeconds": 15.11
-        },
-        {
-          "wave": 9,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 463,
-          "meanSeconds": 16.98
-        },
-        {
-          "wave": 10,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 558,
-          "meanSeconds": 20.68
-        }
-      ]
-    },
-    {
-      "stage": "月光花园",
-      "strategy": "merge_and_recruit",
-      "runs": 128,
-      "wins": 128,
-      "meanFinalHearts": 10,
-      "meanMerges": 30.1,
-      "waves": [
-        {
-          "wave": 1,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 50,
-          "meanSeconds": 8.7
-        },
-        {
-          "wave": 2,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 64,
-          "meanSeconds": 10.98
-        },
-        {
-          "wave": 3,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 67,
-          "meanSeconds": 11.1
-        },
-        {
-          "wave": 4,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 79,
-          "meanSeconds": 12.61
-        },
-        {
-          "wave": 5,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 109,
-          "meanSeconds": 16.61
-        },
-        {
-          "wave": 6,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 99,
-          "meanSeconds": 15.1
-        },
-        {
-          "wave": 7,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 118,
-          "meanSeconds": 13.85
-        },
-        {
-          "wave": 8,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 123.69,
-          "meanSeconds": 14.15
-        },
-        {
-          "wave": 9,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 126.75,
-          "meanSeconds": 15.17
-        },
-        {
-          "wave": 10,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 146.53,
-          "meanSeconds": 20.62
-        }
-      ]
-    },
-    {
-      "stage": "星星山谷",
-      "strategy": "opening_only",
-      "runs": 128,
-      "wins": 0,
-      "meanFinalHearts": 0,
-      "meanMerges": 0,
-      "waves": [
-        {
-          "wave": 1,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 130,
-          "meanSeconds": 10.25
-        },
-        {
-          "wave": 2,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 184,
-          "meanSeconds": 12.55
-        },
-        {
-          "wave": 3,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 247,
-          "meanSeconds": 12.5
-        },
-        {
-          "wave": 4,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 319,
-          "meanSeconds": 15.3
-        },
-        {
-          "wave": 5,
           "reached": 128,
           "survived": 128,
           "meanHearts": 7,
-          "meanCoins": 397,
-          "meanSeconds": 23.5
-        },
-        {
-          "wave": 6,
-          "reached": 128,
-          "survived": 128,
-          "meanHearts": 4,
-          "meanCoins": 478,
-          "meanSeconds": 24.6
-        },
-        {
-          "wave": 7,
-          "reached": 128,
-          "survived": 0,
-          "meanHearts": 0,
-          "meanCoins": 505,
-          "meanSeconds": 16.25
-        },
-        {
-          "wave": 8,
-          "reached": 0,
-          "survived": 0,
-          "meanHearts": null,
-          "meanCoins": null,
-          "meanSeconds": null
+          "meanHeartsLost": 3,
+          "meanCoins": 697,
+          "meanBattleIncome": 99,
+          "meanKills": 19,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 9,
-          "reached": 0,
+          "reached": 128,
           "survived": 0,
-          "meanHearts": null,
-          "meanCoins": null,
-          "meanSeconds": null
+          "meanHearts": 0,
+          "meanHeartsLost": 7,
+          "meanCoins": 745,
+          "meanBattleIncome": 48,
+          "meanKills": 16,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
         },
         {
           "wave": 10,
           "reached": 0,
           "survived": 0,
           "meanHearts": null,
+          "meanHeartsLost": null,
           "meanCoins": null,
-          "meanSeconds": null
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "summon_only",
+      "runs": 128,
+      "wins": 0,
+      "winRate": 0,
+      "winRateCi95": [
+        0,
+        2.9
+      ],
+      "meanFinalHearts": 0,
+      "meanMerges": 0,
+      "meanSummons": 9,
+      "meanTypeDps": {
+        "橘猫": 25.5,
+        "蓝猫": 3.3,
+        "奶牛猫": 3.5
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 110,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 144,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 187,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 239,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 309,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 379,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 458,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 7,
+          "meanHeartsLost": 3,
+          "meanCoins": 537,
+          "meanBattleIncome": 99,
+          "meanKills": 19,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 0,
+          "meanHearts": 0,
+          "meanHeartsLost": 7,
+          "meanCoins": 573,
+          "meanBattleIncome": 48,
+          "meanKills": 16,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "occasional_merge",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 10,
+      "meanMerges": 13.85,
+      "meanSummons": 20,
+      "meanTypeDps": {
+        "橘猫": 36.2,
+        "蓝猫": 7.3,
+        "奶牛猫": 8.1
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 90,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            38.6
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 104,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            46.86,
+            33.08,
+            38.6
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 127,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            38.6
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 159,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            46.7
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 209,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            52.02
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 259,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            57.41,
+            37.6,
+            54.8
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 318,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            63.49,
+            43.49,
+            59.86
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 386,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            70.32,
+            48.52,
+            66.73
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 463,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            70.7,
+            59.3,
+            70.62
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 558,
+          "meanBattleIncome": 135,
+          "meanKills": 26,
+          "meanLaneDps": [
+            70.7,
+            66.05,
+            71.14
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "merge_and_recruit",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 10,
+      "meanMerges": 30.1,
+      "meanSummons": 42.6,
+      "meanTypeDps": {
+        "橘猫": 32.7,
+        "蓝猫": 7.9,
+        "黑猫": 4,
+        "奶牛猫": 8.4,
+        "布偶猫": 2.7
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            56.75,
+            32.79,
+            49.74
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            62.77,
+            36.66,
+            54.84
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            71.8,
+            38.57,
+            57.87
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 79,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            74.87,
+            49.81,
+            62.63
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 109,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            74.87,
+            65.47,
+            68.29
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 99,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 118,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 123.69,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            101.56
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 126.75,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            106.98,
+            72.36,
+            102.5
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 146.53,
+          "meanBattleIncome": 135,
+          "meanKills": 26,
+          "meanLaneDps": [
+            119.85,
+            72.36,
+            106.73
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "synergy",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 10,
+      "meanMerges": 22.52,
+      "meanSummons": 30.52,
+      "meanTypeDps": {
+        "橘猫": 31.7,
+        "蓝猫": 7.9,
+        "黑猫": 4,
+        "奶牛猫": 8.4,
+        "布偶猫": 2.7
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            56.75,
+            32.79,
+            49.74
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            62.77,
+            36.66,
+            54.84
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            71.8,
+            38.57,
+            57.87
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 79,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            74.87,
+            49.81,
+            62.63
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 109,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            74.87,
+            65.47,
+            68.29
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 99,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 118,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 134.75,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 212.69,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 347.69,
+          "meanBattleIncome": 135,
+          "meanKills": 26,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "single_type",
+      "runs": 128,
+      "wins": 124,
+      "winRate": 96.9,
+      "winRateCi95": [
+        92.2,
+        98.8
+      ],
+      "meanFinalHearts": 9.52,
+      "meanMerges": 21.71,
+      "meanSummons": 47.55,
+      "meanTypeDps": {
+        "橘猫": 22.6,
+        "蓝猫": 6.1,
+        "黑猫": 4.3,
+        "奶牛猫": 7.9,
+        "布偶猫": 3
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            77.24,
+            21.12,
+            27.41
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            77.44,
+            23.48,
+            30.81
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            77.44,
+            23.48,
+            35.39
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 79,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            84.44,
+            35.29,
+            44.53
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0.09,
+          "meanCoins": 106.88,
+          "meanBattleIncome": 89.63,
+          "meanKills": 15.97,
+          "meanLaneDps": [
+            93.98,
+            40.9,
+            49.84
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 103.38,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            104.83,
+            43.77,
+            61.28
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.85,
+          "meanHeartsLost": 0.05,
+          "meanCoins": 113.68,
+          "meanBattleIncome": 98.84,
+          "meanKills": 19.95,
+          "meanLaneDps": [
+            107.56,
+            51.87,
+            74.62
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.73,
+          "meanHeartsLost": 0.13,
+          "meanCoins": 121.59,
+          "meanBattleIncome": 107.63,
+          "meanKills": 21.88,
+          "meanLaneDps": [
+            108.6,
+            63.26,
+            82.26
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.68,
+          "meanHeartsLost": 0.05,
+          "meanCoins": 130.82,
+          "meanBattleIncome": 116.86,
+          "meanKills": 23.95,
+          "meanLaneDps": [
+            109.07,
+            64.33,
+            86.64
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 124,
+          "meanHearts": 9.52,
+          "meanHeartsLost": 0.16,
+          "meanCoins": 147.1,
+          "meanBattleIncome": 132.75,
+          "meanKills": 25.89,
+          "meanLaneDps": [
+            109.13,
+            65.01,
+            87.78
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "风铃草原",
+      "strategy": "random_placement",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 9.93,
+      "meanMerges": 22.81,
+      "meanSummons": 30.44,
+      "meanTypeDps": {
+        "橘猫": 23.8,
+        "蓝猫": 6.2,
+        "黑猫": 6,
+        "奶牛猫": 6.6,
+        "布偶猫": 4.2
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.94,
+          "meanHeartsLost": 0.06,
+          "meanCoins": 62.47,
+          "meanBattleIncome": 44.81,
+          "meanKills": 7.94,
+          "meanLaneDps": [
+            66.85,
+            27.91,
+            33.71
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0.01,
+          "meanCoins": 67.38,
+          "meanBattleIncome": 53.98,
+          "meanKills": 9.99,
+          "meanLaneDps": [
+            84.02,
+            38.14,
+            39.77
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 72.57,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            89.33,
+            43.75,
+            48.04
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 86.29,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            93.01,
+            48.03,
+            56.17
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 118.95,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            95.88,
+            59.62,
+            59.27
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 136.13,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            100.62,
+            68.39,
+            67.14
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 166.54,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            108.9,
+            78,
+            82.85
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 207.04,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            113,
+            84.12,
+            95.69
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 260.45,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            114.76,
+            85.18,
+            99.15
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.93,
+          "meanHeartsLost": 0,
+          "meanCoins": 349.04,
+          "meanBattleIncome": 135,
+          "meanKills": 26,
+          "meanLaneDps": [
+            115.1,
+            85.18,
+            99.82
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "opening_only",
+      "runs": 128,
+      "wins": 0,
+      "winRate": 0,
+      "winRateCi95": [
+        0,
+        2.9
+      ],
+      "meanFinalHearts": 0,
+      "meanMerges": 0,
+      "meanSummons": 0,
+      "meanTypeDps": {
+        "橘猫": 25.5,
+        "蓝猫": 3.3,
+        "奶牛猫": 3.5
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 130,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 184,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 247,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 319,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 409,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 499,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 5,
+          "meanHeartsLost": 5,
+          "meanCoins": 583,
+          "meanBattleIncome": 84,
+          "meanKills": 15,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 0,
+          "meanHearts": 0,
+          "meanHeartsLost": 5,
+          "meanCoins": 613,
+          "meanBattleIncome": 30,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 10,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "summon_only",
+      "runs": 128,
+      "wins": 0,
+      "winRate": 0,
+      "winRateCi95": [
+        0,
+        2.9
+      ],
+      "meanFinalHearts": 0,
+      "meanMerges": 0,
+      "meanSummons": 8,
+      "meanTypeDps": {
+        "橘猫": 25.5,
+        "蓝猫": 3.3,
+        "奶牛猫": 3.5
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 110,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 144,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 187,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 239,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 309,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 379,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 5,
+          "meanHeartsLost": 5,
+          "meanCoins": 443,
+          "meanBattleIncome": 84,
+          "meanKills": 15,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 0,
+          "meanHearts": 0,
+          "meanHeartsLost": 5,
+          "meanCoins": 453,
+          "meanBattleIncome": 30,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 10,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "occasional_merge",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 9.98,
+      "meanMerges": 13.85,
+      "meanSummons": 20,
+      "meanTypeDps": {
+        "橘猫": 36.2,
+        "蓝猫": 7.3,
+        "奶牛猫": 8.1
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 90,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            38.6
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 104,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            46.86,
+            33.08,
+            38.6
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 127,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            38.6
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 159,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            46.7
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 209,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            52.02
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 259,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            57.41,
+            37.6,
+            54.8
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 318,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            63.49,
+            43.49,
+            59.86
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 386,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            70.32,
+            48.52,
+            66.73
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 463,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            70.7,
+            59.3,
+            70.62
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.98,
+          "meanHeartsLost": 0.02,
+          "meanCoins": 557.91,
+          "meanBattleIncome": 134.91,
+          "meanKills": 25.99,
+          "meanLaneDps": [
+            70.7,
+            66.05,
+            71.14
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "merge_and_recruit",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 10,
+      "meanMerges": 30.1,
+      "meanSummons": 42.6,
+      "meanTypeDps": {
+        "橘猫": 32.7,
+        "蓝猫": 7.9,
+        "黑猫": 4,
+        "奶牛猫": 8.4,
+        "布偶猫": 2.7
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            56.75,
+            32.79,
+            49.74
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            62.77,
+            36.66,
+            54.84
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            71.8,
+            38.57,
+            57.87
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 79,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            74.87,
+            49.81,
+            62.63
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 109,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            74.87,
+            65.47,
+            68.29
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 99,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 118,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 123.69,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            101.56
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 126.75,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            106.98,
+            72.36,
+            102.5
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 146.53,
+          "meanBattleIncome": 135,
+          "meanKills": 26,
+          "meanLaneDps": [
+            119.85,
+            72.36,
+            106.73
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "synergy",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 10,
+      "meanMerges": 22.52,
+      "meanSummons": 30.52,
+      "meanTypeDps": {
+        "橘猫": 31.7,
+        "蓝猫": 7.9,
+        "黑猫": 4,
+        "奶牛猫": 8.4,
+        "布偶猫": 2.7
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            56.75,
+            32.79,
+            49.74
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            62.77,
+            36.66,
+            54.84
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            71.8,
+            38.57,
+            57.87
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 79,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            74.87,
+            49.81,
+            62.63
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 109,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            74.87,
+            65.47,
+            68.29
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 99,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 118,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 134.75,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 212.69,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 347.69,
+          "meanBattleIncome": 135,
+          "meanKills": 26,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "single_type",
+      "runs": 128,
+      "wins": 120,
+      "winRate": 93.8,
+      "winRateCi95": [
+        88.2,
+        96.8
+      ],
+      "meanFinalHearts": 7.92,
+      "meanMerges": 21.64,
+      "meanSummons": 47.35,
+      "meanTypeDps": {
+        "橘猫": 22.6,
+        "蓝猫": 6.1,
+        "黑猫": 4.2,
+        "奶牛猫": 7.9,
+        "布偶猫": 3
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            77.24,
+            21.12,
+            27.41
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            77.44,
+            23.48,
+            30.81
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            77.44,
+            23.48,
+            35.39
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.97,
+          "meanHeartsLost": 0.03,
+          "meanCoins": 78.91,
+          "meanBattleIncome": 71.91,
+          "meanKills": 13.97,
+          "meanLaneDps": [
+            84.44,
+            35.29,
+            44.53
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.75,
+          "meanHeartsLost": 0.22,
+          "meanCoins": 106.34,
+          "meanBattleIncome": 89.18,
+          "meanKills": 15.89,
+          "meanLaneDps": [
+            93.98,
+            40.9,
+            49.84
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.71,
+          "meanHeartsLost": 0.04,
+          "meanCoins": 103.25,
+          "meanBattleIncome": 89.88,
+          "meanKills": 17.96,
+          "meanLaneDps": [
+            104.87,
+            43.81,
+            61.25
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.67,
+          "meanHeartsLost": 0.04,
+          "meanCoins": 113.7,
+          "meanBattleIncome": 98.88,
+          "meanKills": 19.96,
+          "meanLaneDps": [
+            107.72,
+            51.51,
+            74.32
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.45,
+          "meanHeartsLost": 0.22,
+          "meanCoins": 121.01,
+          "meanBattleIncome": 107.34,
+          "meanKills": 21.78,
+          "meanLaneDps": [
+            108.6,
+            63.66,
+            82
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 126,
+          "meanHearts": 9.22,
+          "meanHeartsLost": 0.23,
+          "meanCoins": 129.61,
+          "meanBattleIncome": 115.57,
+          "meanKills": 23.76,
+          "meanLaneDps": [
+            109.07,
+            64.73,
+            86.35
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 126,
+          "survived": 120,
+          "meanHearts": 8.05,
+          "meanHeartsLost": 1.32,
+          "meanCoins": 141.27,
+          "meanBattleIncome": 127.12,
+          "meanKills": 25.35,
+          "meanLaneDps": [
+            109.25,
+            65.58,
+            87.98
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "月光花园",
+      "strategy": "random_placement",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 9.91,
+      "meanMerges": 22.8,
+      "meanSummons": 30.42,
+      "meanTypeDps": {
+        "橘猫": 23.8,
+        "蓝猫": 6.2,
+        "黑猫": 6,
+        "奶牛猫": 6.6,
+        "布偶猫": 4.2
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.94,
+          "meanHeartsLost": 0.06,
+          "meanCoins": 62.47,
+          "meanBattleIncome": 44.81,
+          "meanKills": 7.94,
+          "meanLaneDps": [
+            66.85,
+            27.91,
+            33.71
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0.02,
+          "meanCoins": 67.34,
+          "meanBattleIncome": 53.93,
+          "meanKills": 9.98,
+          "meanLaneDps": [
+            84.02,
+            38.14,
+            39.77
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 72.52,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            89.33,
+            43.75,
+            48.04
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 86.4,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            93.01,
+            48.03,
+            56.17
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 119.37,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            95.75,
+            59.62,
+            59.27
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 136.4,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            100.62,
+            68.24,
+            67.02
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 166.96,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            108.9,
+            77.76,
+            82.85
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 207.3,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            113,
+            83.88,
+            95.51
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 260.87,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            114.76,
+            85.18,
+            99.15
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 349.3,
+          "meanBattleIncome": 135,
+          "meanKills": 26,
+          "meanLaneDps": [
+            115.1,
+            85.18,
+            99.82
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "opening_only",
+      "runs": 128,
+      "wins": 0,
+      "winRate": 0,
+      "winRateCi95": [
+        0,
+        2.9
+      ],
+      "meanFinalHearts": 0,
+      "meanMerges": 0,
+      "meanSummons": 0,
+      "meanTypeDps": {
+        "橘猫": 25.5,
+        "蓝猫": 3.3,
+        "奶牛猫": 3.5
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 130,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 184,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 247,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 319,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 6,
+          "meanHeartsLost": 4,
+          "meanCoins": 394,
+          "meanBattleIncome": 75,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 0,
+          "meanHearts": 0,
+          "meanHeartsLost": 6,
+          "meanCoins": 427,
+          "meanBattleIncome": 33,
+          "meanKills": 11,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 8,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 9,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 10,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "summon_only",
+      "runs": 128,
+      "wins": 0,
+      "winRate": 0,
+      "winRateCi95": [
+        0,
+        2.9
+      ],
+      "meanFinalHearts": 0,
+      "meanMerges": 0,
+      "meanSummons": 6,
+      "meanTypeDps": {
+        "橘猫": 25.5,
+        "蓝猫": 3.3,
+        "奶牛猫": 3.5
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 110,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 144,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 187,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 239,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 6,
+          "meanHeartsLost": 4,
+          "meanCoins": 294,
+          "meanBattleIncome": 75,
+          "meanKills": 14,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 0,
+          "meanHearts": 0,
+          "meanHeartsLost": 6,
+          "meanCoins": 307,
+          "meanBattleIncome": 33,
+          "meanKills": 11,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            29.6
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 8,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 9,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
+        },
+        {
+          "wave": 10,
+          "reached": 0,
+          "survived": 0,
+          "meanHearts": null,
+          "meanHeartsLost": null,
+          "meanCoins": null,
+          "meanBattleIncome": null,
+          "meanKills": null,
+          "meanLaneDps": null
         }
       ]
     },
@@ -638,89 +2705,170 @@
       "stage": "星星山谷",
       "strategy": "occasional_merge",
       "runs": 128,
-      "wins": 127,
-      "meanFinalHearts": 6.81,
+      "wins": 42,
+      "winRate": 32.8,
+      "winRateCi95": [
+        25.3,
+        41.3
+      ],
+      "meanFinalHearts": 0.33,
       "meanMerges": 13.85,
+      "meanSummons": 20,
+      "meanTypeDps": {
+        "橘猫": 36.2,
+        "蓝猫": 7.3,
+        "奶牛猫": 8.1
+      },
       "waves": [
         {
           "wave": 1,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 90,
-          "meanSeconds": 9.6
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            38.2,
+            29.1,
+            38.6
+          ]
         },
         {
           "wave": 2,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 104,
-          "meanSeconds": 11.99
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            46.86,
+            33.08,
+            38.6
+          ]
         },
         {
           "wave": 3,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 127,
-          "meanSeconds": 11.45
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            38.6
+          ]
         },
         {
           "wave": 4,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 159,
-          "meanSeconds": 13.68
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            46.7
+          ]
         },
         {
           "wave": 5,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 209,
-          "meanSeconds": 21.74
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            54.5,
+            37.6,
+            52.02
+          ]
         },
         {
           "wave": 6,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 259,
-          "meanSeconds": 18.3
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            57.41,
+            37.6,
+            54.8
+          ]
         },
         {
           "wave": 7,
           "reached": 128,
           "survived": 128,
-          "meanHearts": 10,
-          "meanCoins": 318,
-          "meanSeconds": 17.74
+          "meanHearts": 9.55,
+          "meanHeartsLost": 0.45,
+          "meanCoins": 316.66,
+          "meanBattleIncome": 97.66,
+          "meanKills": 19.55,
+          "meanLaneDps": [
+            63.49,
+            43.49,
+            59.86
+          ]
         },
         {
           "wave": 8,
           "reached": 128,
           "survived": 128,
-          "meanHearts": 9.98,
-          "meanCoins": 385.93,
-          "meanSeconds": 18.13
+          "meanHearts": 8.92,
+          "meanHeartsLost": 0.63,
+          "meanCoins": 382.77,
+          "meanBattleIncome": 106.1,
+          "meanKills": 21.37,
+          "meanLaneDps": [
+            70.32,
+            48.52,
+            66.73
+          ]
         },
         {
           "wave": 9,
           "reached": 128,
           "survived": 128,
-          "meanHearts": 9.88,
-          "meanCoins": 462.65,
-          "meanSeconds": 20.18
+          "meanHearts": 6.72,
+          "meanHeartsLost": 2.2,
+          "meanCoins": 453.16,
+          "meanBattleIncome": 110.39,
+          "meanKills": 21.8,
+          "meanLaneDps": [
+            70.7,
+            59.3,
+            70.62
+          ]
         },
         {
           "wave": 10,
           "reached": 128,
-          "survived": 127,
-          "meanHearts": 6.81,
-          "meanCoins": 545.06,
-          "meanSeconds": 24.27
+          "survived": 42,
+          "meanHearts": 0.33,
+          "meanHeartsLost": 6.39,
+          "meanCoins": 490.43,
+          "meanBattleIncome": 77.27,
+          "meanKills": 20.51,
+          "meanLaneDps": [
+            70.7,
+            66.05,
+            71.14
+          ]
         }
       ]
     },
@@ -729,90 +2877,4275 @@
       "strategy": "merge_and_recruit",
       "runs": 128,
       "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
       "meanFinalHearts": 8.41,
       "meanMerges": 30.1,
+      "meanSummons": 42.6,
+      "meanTypeDps": {
+        "橘猫": 32.7,
+        "蓝猫": 7.9,
+        "黑猫": 4,
+        "奶牛猫": 8.4,
+        "布偶猫": 2.7
+      },
       "waves": [
         {
           "wave": 1,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 50,
-          "meanSeconds": 9.18
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            56.75,
+            32.79,
+            49.74
+          ]
         },
         {
           "wave": 2,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 64,
-          "meanSeconds": 11.34
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            62.77,
+            36.66,
+            54.84
+          ]
         },
         {
           "wave": 3,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 67,
-          "meanSeconds": 12
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            71.8,
+            38.57,
+            57.87
+          ]
         },
         {
           "wave": 4,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 79,
-          "meanSeconds": 12.73
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            74.87,
+            49.81,
+            62.63
+          ]
         },
         {
           "wave": 5,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 109,
-          "meanSeconds": 17.31
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            74.87,
+            65.47,
+            68.29
+          ]
         },
         {
           "wave": 6,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 99,
-          "meanSeconds": 15.45
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
         },
         {
           "wave": 7,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 118,
-          "meanSeconds": 14.95
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
         },
         {
           "wave": 8,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 123.69,
-          "meanSeconds": 15.4
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            101.56
+          ]
         },
         {
           "wave": 9,
           "reached": 128,
           "survived": 128,
           "meanHearts": 10,
+          "meanHeartsLost": 0,
           "meanCoins": 126.75,
-          "meanSeconds": 17.14
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            106.98,
+            72.36,
+            102.5
+          ]
         },
         {
           "wave": 10,
           "reached": 128,
           "survived": 128,
           "meanHearts": 8.41,
+          "meanHeartsLost": 1.59,
           "meanCoins": 140.16,
-          "meanSeconds": 23.42
+          "meanBattleIncome": 128.63,
+          "meanKills": 25.47,
+          "meanLaneDps": [
+            119.85,
+            72.36,
+            106.73
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "synergy",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 8.41,
+      "meanMerges": 22.52,
+      "meanSummons": 30.52,
+      "meanTypeDps": {
+        "橘猫": 31.7,
+        "蓝猫": 7.9,
+        "黑猫": 4,
+        "奶牛猫": 8.4,
+        "布偶猫": 2.7
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            56.75,
+            32.79,
+            49.74
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            62.77,
+            36.66,
+            54.84
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            71.8,
+            38.57,
+            57.87
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 79,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            74.87,
+            49.81,
+            62.63
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 109,
+          "meanBattleIncome": 90,
+          "meanKills": 16,
+          "meanLaneDps": [
+            74.87,
+            65.47,
+            68.29
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 99,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 118,
+          "meanBattleIncome": 99,
+          "meanKills": 20,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            78.27
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 134.75,
+          "meanBattleIncome": 108,
+          "meanKills": 22,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 212.69,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 8.41,
+          "meanHeartsLost": 1.59,
+          "meanCoins": 341.31,
+          "meanBattleIncome": 128.63,
+          "meanKills": 25.47,
+          "meanLaneDps": [
+            104.92,
+            72.36,
+            95.91
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "single_type",
+      "runs": 128,
+      "wins": 108,
+      "winRate": 84.4,
+      "winRateCi95": [
+        77.1,
+        89.7
+      ],
+      "meanFinalHearts": 4.8,
+      "meanMerges": 20.91,
+      "meanSummons": 45.05,
+      "meanTypeDps": {
+        "橘猫": 22.5,
+        "蓝猫": 6.1,
+        "黑猫": 4.3,
+        "奶牛猫": 7.9,
+        "布偶猫": 3
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 50,
+          "meanBattleIncome": 45,
+          "meanKills": 8,
+          "meanLaneDps": [
+            77.24,
+            21.12,
+            27.41
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 64,
+          "meanBattleIncome": 54,
+          "meanKills": 10,
+          "meanLaneDps": [
+            77.44,
+            23.48,
+            30.81
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 10,
+          "meanHeartsLost": 0,
+          "meanCoins": 67,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            77.44,
+            23.48,
+            35.39
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.55,
+          "meanHeartsLost": 0.45,
+          "meanCoins": 77.66,
+          "meanBattleIncome": 70.66,
+          "meanKills": 13.55,
+          "meanLaneDps": [
+            84.44,
+            35.29,
+            44.53
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 7.78,
+          "meanHeartsLost": 1.77,
+          "meanCoins": 99.48,
+          "meanBattleIncome": 83.13,
+          "meanKills": 15.26,
+          "meanLaneDps": [
+            93.98,
+            40.9,
+            49.84
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 126,
+          "meanHearts": 7.26,
+          "meanHeartsLost": 0.52,
+          "meanCoins": 100.62,
+          "meanBattleIncome": 87.82,
+          "meanKills": 17.46,
+          "meanLaneDps": [
+            104.64,
+            43.36,
+            61.01
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 126,
+          "survived": 123,
+          "meanHearts": 6.93,
+          "meanHeartsLost": 0.44,
+          "meanCoins": 110.47,
+          "meanBattleIncome": 96.52,
+          "meanKills": 19.48,
+          "meanLaneDps": [
+            107.88,
+            49.99,
+            76.88
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 123,
+          "survived": 119,
+          "meanHearts": 6.76,
+          "meanHeartsLost": 0.34,
+          "meanCoins": 117.62,
+          "meanBattleIncome": 105.2,
+          "meanKills": 21.52,
+          "meanLaneDps": [
+            108.91,
+            63.99,
+            82.82
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 119,
+          "survived": 114,
+          "meanHearts": 6.5,
+          "meanHeartsLost": 0.48,
+          "meanCoins": 126.24,
+          "meanBattleIncome": 113.57,
+          "meanKills": 23.49,
+          "meanLaneDps": [
+            109.95,
+            66.16,
+            87.46
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 114,
+          "survived": 108,
+          "meanHearts": 5.39,
+          "meanHeartsLost": 1.4,
+          "meanCoins": 139.46,
+          "meanBattleIncome": 126.24,
+          "meanKills": 25.21,
+          "meanLaneDps": [
+            110.01,
+            66.43,
+            90.37
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "星星山谷",
+      "strategy": "random_placement",
+      "runs": 128,
+      "wins": 128,
+      "winRate": 100,
+      "winRateCi95": [
+        97.1,
+        100
+      ],
+      "meanFinalHearts": 8.72,
+      "meanMerges": 22.8,
+      "meanSummons": 30.42,
+      "meanTypeDps": {
+        "橘猫": 23.8,
+        "蓝猫": 6.2,
+        "黑猫": 6,
+        "奶牛猫": 6.6,
+        "布偶猫": 4.2
+      },
+      "waves": [
+        {
+          "wave": 1,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.94,
+          "meanHeartsLost": 0.06,
+          "meanCoins": 62.47,
+          "meanBattleIncome": 44.81,
+          "meanKills": 7.94,
+          "meanLaneDps": [
+            66.85,
+            27.91,
+            33.71
+          ]
+        },
+        {
+          "wave": 2,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0.03,
+          "meanCoins": 67.31,
+          "meanBattleIncome": 53.91,
+          "meanKills": 9.97,
+          "meanLaneDps": [
+            84.02,
+            38.14,
+            39.77
+          ]
+        },
+        {
+          "wave": 3,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 72.5,
+          "meanBattleIncome": 63,
+          "meanKills": 12,
+          "meanLaneDps": [
+            89.33,
+            43.75,
+            48.04
+          ]
+        },
+        {
+          "wave": 4,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.91,
+          "meanHeartsLost": 0,
+          "meanCoins": 86.38,
+          "meanBattleIncome": 72,
+          "meanKills": 14,
+          "meanLaneDps": [
+            93.01,
+            48.03,
+            56.17
+          ]
+        },
+        {
+          "wave": 5,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.67,
+          "meanHeartsLost": 0.23,
+          "meanCoins": 118.41,
+          "meanBattleIncome": 89.06,
+          "meanKills": 15.92,
+          "meanLaneDps": [
+            95.75,
+            59.62,
+            59.27
+          ]
+        },
+        {
+          "wave": 6,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.67,
+          "meanHeartsLost": 0,
+          "meanCoins": 135.59,
+          "meanBattleIncome": 90,
+          "meanKills": 18,
+          "meanLaneDps": [
+            100.62,
+            68.24,
+            67.02
+          ]
+        },
+        {
+          "wave": 7,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.65,
+          "meanHeartsLost": 0.02,
+          "meanCoins": 165.93,
+          "meanBattleIncome": 98.93,
+          "meanKills": 19.98,
+          "meanLaneDps": [
+            108.9,
+            77.76,
+            82.85
+          ]
+        },
+        {
+          "wave": 8,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.63,
+          "meanHeartsLost": 0.02,
+          "meanCoins": 206.23,
+          "meanBattleIncome": 107.95,
+          "meanKills": 21.98,
+          "meanLaneDps": [
+            113,
+            83.88,
+            95.51
+          ]
+        },
+        {
+          "wave": 9,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 9.63,
+          "meanHeartsLost": 0,
+          "meanCoins": 259.79,
+          "meanBattleIncome": 117,
+          "meanKills": 24,
+          "meanLaneDps": [
+            114.76,
+            85.18,
+            99.15
+          ]
+        },
+        {
+          "wave": 10,
+          "reached": 128,
+          "survived": 128,
+          "meanHearts": 8.72,
+          "meanHeartsLost": 0.91,
+          "meanCoins": 344.57,
+          "meanBattleIncome": 131.34,
+          "meanKills": 25.7,
+          "meanLaneDps": [
+            115.1,
+            85.18,
+            99.82
+          ]
         }
       ]
     }
-  ]
+  ],
+  "validation": {
+    "label": "validation",
+    "seeds": [
+      9001,
+      9128
+    ],
+    "runs": 128,
+    "summaries": [
+      {
+        "stage": "风铃草原",
+        "strategy": "opening_only",
+        "runs": 128,
+        "wins": 0,
+        "winRate": 0,
+        "winRateCi95": [
+          0,
+          2.9
+        ],
+        "meanFinalHearts": 0,
+        "meanMerges": 0,
+        "meanSummons": 0,
+        "meanTypeDps": {
+          "橘猫": 25.5,
+          "蓝猫": 3.3,
+          "奶牛猫": 3.5
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 130,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 184,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 247,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 319,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 409,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 499,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 598,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 7,
+            "meanHeartsLost": 3,
+            "meanCoins": 697,
+            "meanBattleIncome": 99,
+            "meanKills": 19,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 0,
+            "meanHearts": 0,
+            "meanHeartsLost": 7,
+            "meanCoins": 745,
+            "meanBattleIncome": 48,
+            "meanKills": 16,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          }
+        ]
+      },
+      {
+        "stage": "风铃草原",
+        "strategy": "summon_only",
+        "runs": 128,
+        "wins": 0,
+        "winRate": 0,
+        "winRateCi95": [
+          0,
+          2.9
+        ],
+        "meanFinalHearts": 0,
+        "meanMerges": 0,
+        "meanSummons": 9,
+        "meanTypeDps": {
+          "橘猫": 25.5,
+          "蓝猫": 3.3,
+          "奶牛猫": 3.5
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 110,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 144,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 187,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 239,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 309,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 379,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 458,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 7,
+            "meanHeartsLost": 3,
+            "meanCoins": 537,
+            "meanBattleIncome": 99,
+            "meanKills": 19,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 0,
+            "meanHearts": 0,
+            "meanHeartsLost": 7,
+            "meanCoins": 573,
+            "meanBattleIncome": 48,
+            "meanKills": 16,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          }
+        ]
+      },
+      {
+        "stage": "风铃草原",
+        "strategy": "occasional_merge",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 10,
+        "meanMerges": 13.84,
+        "meanSummons": 20,
+        "meanTypeDps": {
+          "橘猫": 36.1,
+          "蓝猫": 7.3,
+          "奶牛猫": 8.1
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 90,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              38.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 104,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              46.6,
+              32.95,
+              38.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 127,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              38.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 159,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              42.65
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 209,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              50.12
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 259,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              57.79,
+              37.6,
+              54.8
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 318,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              64.12,
+              42.87,
+              59.86
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 386,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              70.32,
+              47.9,
+              65.82
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 463,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              70.7,
+              60.19,
+              70.23
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 558,
+            "meanBattleIncome": 135,
+            "meanKills": 26,
+            "meanLaneDps": [
+              70.7,
+              66.55,
+              71.14
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "风铃草原",
+        "strategy": "merge_and_recruit",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 10,
+        "meanMerges": 30.13,
+        "meanSummons": 42.73,
+        "meanTypeDps": {
+          "橘猫": 32.6,
+          "蓝猫": 8,
+          "黑猫": 3.5,
+          "奶牛猫": 8.5,
+          "布偶猫": 3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              57.01,
+              32.37,
+              49.65
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              57.01,
+              36.48,
+              55.27
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              69.97,
+              38.58,
+              57.5
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 79,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              75.36,
+              48.69,
+              63.39
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 109,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              75.36,
+              64.91,
+              69.53
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 99,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 118,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 124.34,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              102.01
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 127.03,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              107.05,
+              72.6,
+              103.19
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 146.34,
+            "meanBattleIncome": 135,
+            "meanKills": 26,
+            "meanLaneDps": [
+              121.98,
+              72.6,
+              106.01
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "风铃草原",
+        "strategy": "synergy",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 10,
+        "meanMerges": 22.55,
+        "meanSummons": 30.55,
+        "meanTypeDps": {
+          "橘猫": 31.7,
+          "蓝猫": 8,
+          "黑猫": 3.5,
+          "奶牛猫": 8.5,
+          "布偶猫": 3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              57.01,
+              32.37,
+              49.65
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              57.01,
+              36.48,
+              55.27
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              69.97,
+              38.58,
+              57.5
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 79,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              75.36,
+              48.69,
+              63.39
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 109,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              75.36,
+              64.91,
+              69.53
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 99,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 118,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 133.81,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 212.06,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 347.06,
+            "meanBattleIncome": 135,
+            "meanKills": 26,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "风铃草原",
+        "strategy": "single_type",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 9.83,
+        "meanMerges": 21.32,
+        "meanSummons": 47.91,
+        "meanTypeDps": {
+          "橘猫": 21.9,
+          "蓝猫": 5.7,
+          "黑猫": 4.1,
+          "奶牛猫": 7.9,
+          "布偶猫": 3.3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              77.34,
+              21.17,
+              27.37
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              77.54,
+              24.03,
+              27.81
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              77.6,
+              26.36,
+              32.37
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 79,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              86.4,
+              33.83,
+              42.47
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.91,
+            "meanHeartsLost": 0.09,
+            "meanCoins": 106.53,
+            "meanBattleIncome": 89.63,
+            "meanKills": 15.97,
+            "meanLaneDps": [
+              93.94,
+              38.54,
+              49.81
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.91,
+            "meanHeartsLost": 0,
+            "meanCoins": 104.16,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              105.96,
+              40.66,
+              59.76
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.9,
+            "meanHeartsLost": 0.01,
+            "meanCoins": 112.6,
+            "meanBattleIncome": 98.98,
+            "meanKills": 19.99,
+            "meanLaneDps": [
+              108.22,
+              49.1,
+              72.59
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.9,
+            "meanHeartsLost": 0,
+            "meanCoins": 122.23,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              109.68,
+              61.54,
+              80.78
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.9,
+            "meanHeartsLost": 0,
+            "meanCoins": 132.07,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              109.85,
+              62.31,
+              86.15
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.83,
+            "meanHeartsLost": 0.07,
+            "meanCoins": 148.73,
+            "meanBattleIncome": 134.72,
+            "meanKills": 25.98,
+            "meanLaneDps": [
+              110.01,
+              62.7,
+              88.15
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "风铃草原",
+        "strategy": "random_placement",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 10,
+        "meanMerges": 22.84,
+        "meanSummons": 30.45,
+        "meanTypeDps": {
+          "橘猫": 23.2,
+          "蓝猫": 6.2,
+          "黑猫": 5.9,
+          "奶牛猫": 6.4,
+          "布偶猫": 4.2
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 61.41,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              69.55,
+              26.3,
+              31.43
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 69.16,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              83.81,
+              37.74,
+              35.11
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 73.72,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              88.38,
+              42.92,
+              44.84
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 85.41,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              91.83,
+              47.97,
+              52.51
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 116.97,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              95.42,
+              58.09,
+              57.03
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 135.56,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              100,
+              70.24,
+              64.22
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 164.25,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              106.86,
+              76.24,
+              83.64
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 203.03,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              111.1,
+              83.64,
+              92.38
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 258,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              112.4,
+              85.44,
+              97.72
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 348.94,
+            "meanBattleIncome": 135,
+            "meanKills": 26,
+            "meanLaneDps": [
+              112.69,
+              85.88,
+              98.32
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "月光花园",
+        "strategy": "opening_only",
+        "runs": 128,
+        "wins": 0,
+        "winRate": 0,
+        "winRateCi95": [
+          0,
+          2.9
+        ],
+        "meanFinalHearts": 0,
+        "meanMerges": 0,
+        "meanSummons": 0,
+        "meanTypeDps": {
+          "橘猫": 25.5,
+          "蓝猫": 3.3,
+          "奶牛猫": 3.5
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 130,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 184,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 247,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 319,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 409,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 499,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 5,
+            "meanHeartsLost": 5,
+            "meanCoins": 583,
+            "meanBattleIncome": 84,
+            "meanKills": 15,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 0,
+            "meanHearts": 0,
+            "meanHeartsLost": 5,
+            "meanCoins": 613,
+            "meanBattleIncome": 30,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 10,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          }
+        ]
+      },
+      {
+        "stage": "月光花园",
+        "strategy": "summon_only",
+        "runs": 128,
+        "wins": 0,
+        "winRate": 0,
+        "winRateCi95": [
+          0,
+          2.9
+        ],
+        "meanFinalHearts": 0,
+        "meanMerges": 0,
+        "meanSummons": 8,
+        "meanTypeDps": {
+          "橘猫": 25.5,
+          "蓝猫": 3.3,
+          "奶牛猫": 3.5
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 110,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 144,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 187,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 239,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 309,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 379,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 5,
+            "meanHeartsLost": 5,
+            "meanCoins": 443,
+            "meanBattleIncome": 84,
+            "meanKills": 15,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 0,
+            "meanHearts": 0,
+            "meanHeartsLost": 5,
+            "meanCoins": 453,
+            "meanBattleIncome": 30,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 10,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          }
+        ]
+      },
+      {
+        "stage": "月光花园",
+        "strategy": "occasional_merge",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 10,
+        "meanMerges": 13.84,
+        "meanSummons": 20,
+        "meanTypeDps": {
+          "橘猫": 36.1,
+          "蓝猫": 7.3,
+          "奶牛猫": 8.1
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 90,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              38.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 104,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              46.6,
+              32.95,
+              38.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 127,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              38.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 159,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              42.65
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 209,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              50.12
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 259,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              57.79,
+              37.6,
+              54.8
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 318,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              64.12,
+              42.87,
+              59.86
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 386,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              70.32,
+              47.9,
+              65.82
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 463,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              70.7,
+              60.19,
+              70.23
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 558,
+            "meanBattleIncome": 135,
+            "meanKills": 26,
+            "meanLaneDps": [
+              70.7,
+              66.55,
+              71.14
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "月光花园",
+        "strategy": "merge_and_recruit",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 10,
+        "meanMerges": 30.13,
+        "meanSummons": 42.73,
+        "meanTypeDps": {
+          "橘猫": 32.6,
+          "蓝猫": 8,
+          "黑猫": 3.5,
+          "奶牛猫": 8.5,
+          "布偶猫": 3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              57.01,
+              32.37,
+              49.65
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              57.01,
+              36.48,
+              55.27
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              69.97,
+              38.58,
+              57.5
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 79,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              75.36,
+              48.69,
+              63.39
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 109,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              75.36,
+              64.91,
+              69.53
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 99,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 118,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 124.34,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              102.01
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 127.03,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              107.05,
+              72.6,
+              103.19
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 146.34,
+            "meanBattleIncome": 135,
+            "meanKills": 26,
+            "meanLaneDps": [
+              121.98,
+              72.6,
+              106.01
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "月光花园",
+        "strategy": "synergy",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 10,
+        "meanMerges": 22.55,
+        "meanSummons": 30.55,
+        "meanTypeDps": {
+          "橘猫": 31.7,
+          "蓝猫": 8,
+          "黑猫": 3.5,
+          "奶牛猫": 8.5,
+          "布偶猫": 3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              57.01,
+              32.37,
+              49.65
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              57.01,
+              36.48,
+              55.27
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              69.97,
+              38.58,
+              57.5
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 79,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              75.36,
+              48.69,
+              63.39
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 109,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              75.36,
+              64.91,
+              69.53
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 99,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 118,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 133.81,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 212.06,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 347.06,
+            "meanBattleIncome": 135,
+            "meanKills": 26,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "月光花园",
+        "strategy": "single_type",
+        "runs": 128,
+        "wins": 126,
+        "winRate": 98.4,
+        "winRateCi95": [
+          94.5,
+          99.6
+        ],
+        "meanFinalHearts": 7.95,
+        "meanMerges": 21.33,
+        "meanSummons": 47.86,
+        "meanTypeDps": {
+          "橘猫": 21.9,
+          "蓝猫": 5.7,
+          "黑猫": 4.1,
+          "奶牛猫": 7.9,
+          "布偶猫": 3.3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              77.34,
+              21.17,
+              27.37
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              77.54,
+              24.03,
+              27.81
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              77.6,
+              26.36,
+              32.37
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0.01,
+            "meanCoins": 78.98,
+            "meanBattleIncome": 71.98,
+            "meanKills": 13.99,
+            "meanLaneDps": [
+              86.4,
+              33.83,
+              42.47
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.84,
+            "meanHeartsLost": 0.15,
+            "meanCoins": 106.34,
+            "meanBattleIncome": 89.46,
+            "meanKills": 15.91,
+            "meanLaneDps": [
+              93.94,
+              38.54,
+              49.81
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.79,
+            "meanHeartsLost": 0.05,
+            "meanCoins": 104.09,
+            "meanBattleIncome": 89.84,
+            "meanKills": 17.95,
+            "meanLaneDps": [
+              105.96,
+              40.66,
+              59.76
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.77,
+            "meanHeartsLost": 0.02,
+            "meanCoins": 112.39,
+            "meanBattleIncome": 98.93,
+            "meanKills": 19.98,
+            "meanLaneDps": [
+              108.22,
+              49.1,
+              72.59
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.73,
+            "meanHeartsLost": 0.03,
+            "meanCoins": 122.02,
+            "meanBattleIncome": 107.91,
+            "meanKills": 21.97,
+            "meanLaneDps": [
+              109.68,
+              61.54,
+              80.78
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.66,
+            "meanHeartsLost": 0.08,
+            "meanCoins": 131.69,
+            "meanBattleIncome": 116.77,
+            "meanKills": 23.92,
+            "meanLaneDps": [
+              109.85,
+              62.55,
+              86.15
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 126,
+            "meanHearts": 7.95,
+            "meanHeartsLost": 1.7,
+            "meanCoins": 141.33,
+            "meanBattleIncome": 127.45,
+            "meanKills": 25.33,
+            "meanLaneDps": [
+              110.01,
+              62.94,
+              88.15
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "月光花园",
+        "strategy": "random_placement",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 9.95,
+        "meanMerges": 22.84,
+        "meanSummons": 30.45,
+        "meanTypeDps": {
+          "橘猫": 23.2,
+          "蓝猫": 6.2,
+          "黑猫": 5.9,
+          "奶牛猫": 6.4,
+          "布偶猫": 4.2
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 61.41,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              69.55,
+              26.3,
+              31.43
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0.01,
+            "meanCoins": 69.13,
+            "meanBattleIncome": 53.98,
+            "meanKills": 9.99,
+            "meanLaneDps": [
+              83.81,
+              37.74,
+              35.11
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0,
+            "meanCoins": 73.7,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              88.38,
+              42.92,
+              44.84
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0,
+            "meanCoins": 85.38,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              91.83,
+              47.97,
+              52.51
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0,
+            "meanCoins": 116.95,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              95.42,
+              58.09,
+              57.03
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0,
+            "meanCoins": 135.54,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              100,
+              70.24,
+              64.22
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0,
+            "meanCoins": 164.23,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              106.86,
+              76.24,
+              83.64
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.98,
+            "meanHeartsLost": 0.01,
+            "meanCoins": 202.98,
+            "meanBattleIncome": 107.98,
+            "meanKills": 21.99,
+            "meanLaneDps": [
+              111.1,
+              83.64,
+              92.38
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.96,
+            "meanHeartsLost": 0.02,
+            "meanCoins": 257.88,
+            "meanBattleIncome": 116.93,
+            "meanKills": 23.98,
+            "meanLaneDps": [
+              112.4,
+              85.44,
+              97.72
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.95,
+            "meanHeartsLost": 0.01,
+            "meanCoins": 348.8,
+            "meanBattleIncome": 134.98,
+            "meanKills": 25.99,
+            "meanLaneDps": [
+              112.69,
+              85.88,
+              98.32
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "星星山谷",
+        "strategy": "opening_only",
+        "runs": 128,
+        "wins": 0,
+        "winRate": 0,
+        "winRateCi95": [
+          0,
+          2.9
+        ],
+        "meanFinalHearts": 0,
+        "meanMerges": 0,
+        "meanSummons": 0,
+        "meanTypeDps": {
+          "橘猫": 25.5,
+          "蓝猫": 3.3,
+          "奶牛猫": 3.5
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 130,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 184,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 247,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 319,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 6,
+            "meanHeartsLost": 4,
+            "meanCoins": 394,
+            "meanBattleIncome": 75,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 0,
+            "meanHearts": 0,
+            "meanHeartsLost": 6,
+            "meanCoins": 427,
+            "meanBattleIncome": 33,
+            "meanKills": 11,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 8,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 9,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 10,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          }
+        ]
+      },
+      {
+        "stage": "星星山谷",
+        "strategy": "summon_only",
+        "runs": 128,
+        "wins": 0,
+        "winRate": 0,
+        "winRateCi95": [
+          0,
+          2.9
+        ],
+        "meanFinalHearts": 0,
+        "meanMerges": 0,
+        "meanSummons": 6,
+        "meanTypeDps": {
+          "橘猫": 25.5,
+          "蓝猫": 3.3,
+          "奶牛猫": 3.5
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 110,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 144,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 187,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 239,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 6,
+            "meanHeartsLost": 4,
+            "meanCoins": 294,
+            "meanBattleIncome": 75,
+            "meanKills": 14,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 0,
+            "meanHearts": 0,
+            "meanHeartsLost": 6,
+            "meanCoins": 307,
+            "meanBattleIncome": 33,
+            "meanKills": 11,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              29.6
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 8,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 9,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          },
+          {
+            "wave": 10,
+            "reached": 0,
+            "survived": 0,
+            "meanHearts": null,
+            "meanHeartsLost": null,
+            "meanCoins": null,
+            "meanBattleIncome": null,
+            "meanKills": null,
+            "meanLaneDps": null
+          }
+        ]
+      },
+      {
+        "stage": "星星山谷",
+        "strategy": "occasional_merge",
+        "runs": 128,
+        "wins": 41,
+        "winRate": 32,
+        "winRateCi95": [
+          24.6,
+          40.5
+        ],
+        "meanFinalHearts": 0.32,
+        "meanMerges": 13.84,
+        "meanSummons": 20,
+        "meanTypeDps": {
+          "橘猫": 36.1,
+          "蓝猫": 7.3,
+          "奶牛猫": 8.1
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 90,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              38.2,
+              29.1,
+              38.6
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 104,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              46.6,
+              32.95,
+              38.6
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 127,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              38.6
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 159,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              42.65
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 209,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              54.5,
+              37.6,
+              50.12
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 259,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              57.79,
+              37.6,
+              54.8
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.59,
+            "meanHeartsLost": 0.41,
+            "meanCoins": 316.78,
+            "meanBattleIncome": 97.78,
+            "meanKills": 19.59,
+            "meanLaneDps": [
+              64.12,
+              42.87,
+              59.86
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 8.85,
+            "meanHeartsLost": 0.74,
+            "meanCoins": 382.55,
+            "meanBattleIncome": 105.77,
+            "meanKills": 21.26,
+            "meanLaneDps": [
+              70.32,
+              47.9,
+              65.82
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 6.6,
+            "meanHeartsLost": 2.25,
+            "meanCoins": 452.8,
+            "meanBattleIncome": 110.25,
+            "meanKills": 21.75,
+            "meanLaneDps": [
+              70.7,
+              60.19,
+              70.23
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 41,
+            "meanHearts": 0.32,
+            "meanHeartsLost": 6.28,
+            "meanCoins": 489.75,
+            "meanBattleIncome": 76.95,
+            "meanKills": 20.52,
+            "meanLaneDps": [
+              70.7,
+              66.55,
+              71.14
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "星星山谷",
+        "strategy": "merge_and_recruit",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 8.57,
+        "meanMerges": 30.13,
+        "meanSummons": 42.73,
+        "meanTypeDps": {
+          "橘猫": 32.6,
+          "蓝猫": 8,
+          "黑猫": 3.5,
+          "奶牛猫": 8.5,
+          "布偶猫": 3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              57.01,
+              32.37,
+              49.65
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              57.01,
+              36.48,
+              55.27
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              69.97,
+              38.58,
+              57.5
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 79,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              75.36,
+              48.69,
+              63.39
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 109,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              75.36,
+              64.91,
+              69.53
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 99,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 118,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 124.34,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              102.01
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 127.03,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              107.05,
+              72.6,
+              103.19
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 8.57,
+            "meanHeartsLost": 1.43,
+            "meanCoins": 140.63,
+            "meanBattleIncome": 129.28,
+            "meanKills": 25.52,
+            "meanLaneDps": [
+              121.98,
+              72.6,
+              106.01
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "星星山谷",
+        "strategy": "synergy",
+        "runs": 128,
+        "wins": 128,
+        "winRate": 100,
+        "winRateCi95": [
+          97.1,
+          100
+        ],
+        "meanFinalHearts": 8.57,
+        "meanMerges": 22.55,
+        "meanSummons": 30.55,
+        "meanTypeDps": {
+          "橘猫": 31.7,
+          "蓝猫": 8,
+          "黑猫": 3.5,
+          "奶牛猫": 8.5,
+          "布偶猫": 3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              57.01,
+              32.37,
+              49.65
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              57.01,
+              36.48,
+              55.27
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              69.97,
+              38.58,
+              57.5
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 79,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              75.36,
+              48.69,
+              63.39
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 109,
+            "meanBattleIncome": 90,
+            "meanKills": 16,
+            "meanLaneDps": [
+              75.36,
+              64.91,
+              69.53
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 99,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 118,
+            "meanBattleIncome": 99,
+            "meanKills": 20,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              78.49
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 133.81,
+            "meanBattleIncome": 108,
+            "meanKills": 22,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 212.06,
+            "meanBattleIncome": 117,
+            "meanKills": 24,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 8.57,
+            "meanHeartsLost": 1.43,
+            "meanCoins": 341.34,
+            "meanBattleIncome": 129.28,
+            "meanKills": 25.52,
+            "meanLaneDps": [
+              105.41,
+              72.6,
+              97.78
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "星星山谷",
+        "strategy": "single_type",
+        "runs": 128,
+        "wins": 106,
+        "winRate": 82.8,
+        "winRateCi95": [
+          75.3,
+          88.4
+        ],
+        "meanFinalHearts": 4.12,
+        "meanMerges": 20.55,
+        "meanSummons": 45.77,
+        "meanTypeDps": {
+          "橘猫": 21.8,
+          "蓝猫": 5.7,
+          "黑猫": 4.1,
+          "奶牛猫": 7.8,
+          "布偶猫": 3.3
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 50,
+            "meanBattleIncome": 45,
+            "meanKills": 8,
+            "meanLaneDps": [
+              77.34,
+              21.17,
+              27.37
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 64,
+            "meanBattleIncome": 54,
+            "meanKills": 10,
+            "meanLaneDps": [
+              77.54,
+              24.03,
+              27.81
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 10,
+            "meanHeartsLost": 0,
+            "meanCoins": 67,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              77.6,
+              26.36,
+              32.37
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.7,
+            "meanHeartsLost": 0.3,
+            "meanCoins": 78.09,
+            "meanBattleIncome": 71.09,
+            "meanKills": 13.7,
+            "meanLaneDps": [
+              86.4,
+              33.83,
+              42.47
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 7.45,
+            "meanHeartsLost": 2.24,
+            "meanCoins": 97.44,
+            "meanBattleIncome": 81.26,
+            "meanKills": 15.1,
+            "meanLaneDps": [
+              93.94,
+              38.54,
+              49.81
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 127,
+            "meanHearts": 6.9,
+            "meanHeartsLost": 0.55,
+            "meanCoins": 102.34,
+            "meanBattleIncome": 88.03,
+            "meanKills": 17.44,
+            "meanLaneDps": [
+              105.96,
+              40.74,
+              59.76
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 127,
+            "survived": 126,
+            "meanHearts": 6.52,
+            "meanHeartsLost": 0.43,
+            "meanCoins": 109.05,
+            "meanBattleIncome": 97.32,
+            "meanKills": 19.54,
+            "meanLaneDps": [
+              108.34,
+              47.23,
+              74.9
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 126,
+            "survived": 124,
+            "meanHearts": 6.26,
+            "meanHeartsLost": 0.31,
+            "meanCoins": 118.9,
+            "meanBattleIncome": 106.26,
+            "meanKills": 21.64,
+            "meanLaneDps": [
+              109.91,
+              61.52,
+              81.61
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 124,
+            "survived": 114,
+            "meanHearts": 5.75,
+            "meanHeartsLost": 0.61,
+            "meanCoins": 124.62,
+            "meanBattleIncome": 111.31,
+            "meanKills": 23.31,
+            "meanLaneDps": [
+              110.04,
+              62.34,
+              84.78
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 114,
+            "survived": 106,
+            "meanHearts": 4.62,
+            "meanHeartsLost": 1.63,
+            "meanCoins": 136.9,
+            "meanBattleIncome": 123.87,
+            "meanKills": 25.1,
+            "meanLaneDps": [
+              110.26,
+              63.32,
+              89.57
+            ]
+          }
+        ]
+      },
+      {
+        "stage": "星星山谷",
+        "strategy": "random_placement",
+        "runs": 128,
+        "wins": 127,
+        "winRate": 99.2,
+        "winRateCi95": [
+          95.7,
+          99.9
+        ],
+        "meanFinalHearts": 8.48,
+        "meanMerges": 22.82,
+        "meanSummons": 30.44,
+        "meanTypeDps": {
+          "橘猫": 23.2,
+          "蓝猫": 6.2,
+          "黑猫": 5.9,
+          "奶牛猫": 6.5,
+          "布偶猫": 4.2
+        },
+        "waves": [
+          {
+            "wave": 1,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.99,
+            "meanHeartsLost": 0.01,
+            "meanCoins": 61.38,
+            "meanBattleIncome": 44.98,
+            "meanKills": 7.99,
+            "meanLaneDps": [
+              69.55,
+              26.3,
+              31.43
+            ]
+          },
+          {
+            "wave": 2,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.98,
+            "meanHeartsLost": 0.02,
+            "meanCoins": 69.09,
+            "meanBattleIncome": 53.95,
+            "meanKills": 9.98,
+            "meanLaneDps": [
+              83.81,
+              37.74,
+              35.11
+            ]
+          },
+          {
+            "wave": 3,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.98,
+            "meanHeartsLost": 0,
+            "meanCoins": 73.65,
+            "meanBattleIncome": 63,
+            "meanKills": 12,
+            "meanLaneDps": [
+              88.38,
+              42.92,
+              44.84
+            ]
+          },
+          {
+            "wave": 4,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.98,
+            "meanHeartsLost": 0,
+            "meanCoins": 85.34,
+            "meanBattleIncome": 72,
+            "meanKills": 14,
+            "meanLaneDps": [
+              91.83,
+              47.97,
+              52.51
+            ]
+          },
+          {
+            "wave": 5,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.71,
+            "meanHeartsLost": 0.27,
+            "meanCoins": 115.84,
+            "meanBattleIncome": 88.95,
+            "meanKills": 15.91,
+            "meanLaneDps": [
+              95.42,
+              58.09,
+              57.03
+            ]
+          },
+          {
+            "wave": 6,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.71,
+            "meanHeartsLost": 0,
+            "meanCoins": 134.75,
+            "meanBattleIncome": 90,
+            "meanKills": 18,
+            "meanLaneDps": [
+              100,
+              70.24,
+              64.22
+            ]
+          },
+          {
+            "wave": 7,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.69,
+            "meanHeartsLost": 0.02,
+            "meanCoins": 163.21,
+            "meanBattleIncome": 98.93,
+            "meanKills": 19.98,
+            "meanLaneDps": [
+              106.86,
+              76.24,
+              83.64
+            ]
+          },
+          {
+            "wave": 8,
+            "reached": 128,
+            "survived": 128,
+            "meanHearts": 9.64,
+            "meanHeartsLost": 0.05,
+            "meanCoins": 202.01,
+            "meanBattleIncome": 107.86,
+            "meanKills": 21.95,
+            "meanLaneDps": [
+              111.1,
+              83.64,
+              92.38
+            ]
+          },
+          {
+            "wave": 9,
+            "reached": 128,
+            "survived": 127,
+            "meanHearts": 9.6,
+            "meanHeartsLost": 0.04,
+            "meanCoins": 256.46,
+            "meanBattleIncome": 116.48,
+            "meanKills": 23.95,
+            "meanLaneDps": [
+              112.4,
+              85.44,
+              97.72
+            ]
+          },
+          {
+            "wave": 10,
+            "reached": 127,
+            "survived": 127,
+            "meanHearts": 8.54,
+            "meanHeartsLost": 1.13,
+            "meanCoins": 342.63,
+            "meanBattleIncome": 130.46,
+            "meanKills": 25.62,
+            "meanLaneDps": [
+              112.74,
+              85.71,
+              98.65
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "analysis": {
+    "perfectCount": 11,
+    "easyCount": 9,
+    "dominantType": "橘猫",
+    "notes": [
+      "9 个「策略×地图」组合满通关且平均生命 ≥9.5/10：对自动化策略而言偏简单。",
+      "风铃草原：合成阵容 100%（生命 10）vs 不合成 0%（生命 0）",
+      "月光花园：合成阵容 100%（生命 10）vs 不合成 0%（生命 0）",
+      "星星山谷：合成阵容 100%（生命 8.57）vs 不合成 0%（生命 0）",
+      "阵容输出集中于橘猫（估算占比 59%）：存在单角色占优风险。",
+      "随机布阵策略三图通关率均 ≥95%：几乎任何会合成的玩家都能通关，难度上限不足。",
+      "局限：自动化策略与真实玩家操作存在差距；通关率不等于难度感受，需真人试玩验证（playtest-research）。"
+    ]
+  }
 }

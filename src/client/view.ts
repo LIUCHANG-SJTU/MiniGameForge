@@ -45,6 +45,11 @@ export class GameView {
   private touch: { hit: Hit; x: number; y: number } | null = null;
   private mergePulse = 0;
   private lastMerges = 0;
+  private flash = new Map<number, number>();
+  private homeFlash = 0;
+  private bossTimer = 0;
+  private bossSeen = false;
+  private bannerWave = 0;
 
   constructor(readonly session: Session, private draw: Surface) {}
 
@@ -117,6 +122,47 @@ export class GameView {
     }
   }
 
+  /** Text with a light outline so numbers stay readable on any lane color. */
+  private outlined(value: string, x: number, y: number, size: number, color: string) {
+    for (const [ox, oy] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const)
+      this.draw.text(value, x + ox, y + oy, size, '#fffdf2', true);
+    this.draw.text(value, x, y, size, color, true);
+  }
+
+  private drawEnemy(enemy: game.Enemy) {
+    const d = this.draw;
+    const wobble = Math.sin(enemy.y * 42 + enemy.id * 1.7) * 2;
+    const x = laneX(enemy.lane) + wobble;
+    const y = enemyY(enemy.y);
+    const r = enemy.boss ? 15 : enemy.tough ? 11.5 : 9;
+    const body = enemy.slow > 0 ? '#8fc0d8' : enemy.boss ? '#b57a8e' : enemy.tough ? '#8a7aa6' : '#c99a62';
+    const rim = enemy.slow > 0 ? '#5b8ba6' : enemy.boss ? '#7e4f61' : enemy.tough ? '#5c5178' : '#8f6b3e';
+    d.ellipse(x, y + r * 0.85, r * 1.15, 4, '#233b3325');
+    const spikes = enemy.boss ? 12 : 8;
+    const points: number[] = [];
+    for (let i = 0; i < spikes * 2; i++) {
+      const angle = i / (spikes * 2) * Math.PI * 2;
+      const radius = (i % 2 ? 1.3 : 1.02) * r;
+      points.push(x + Math.cos(angle) * radius, y + Math.sin(angle) * radius * 0.92);
+    }
+    d.poly(points, rim);
+    d.ellipse(x, y, r * 0.95, r * 0.85, body);
+    for (const side of [-1, 1]) {
+      d.ellipse(x + side * r * 0.32, y + r * 0.12, r * 0.17, r * 0.22, '#fffdf2');
+      d.ellipse(x + side * r * 0.32, y + r * 0.2, r * 0.085, r * 0.105, '#2c3e37');
+    }
+    if (enemy.tough || enemy.boss) for (const side of [-1, 1])
+      d.line(x + side * r * 0.52, y - r * 0.06, x + side * r * 0.16, y + r * 0.02, 1.6, '#463a30');
+    if (enemy.boss) d.poly([x - r * 0.42, y - r * 0.75, x - r * 0.42, y - r * 1.22, x - r * 0.2, y - r * 0.92,
+      x, y - r * 1.32, x + r * 0.2, y - r * 0.92, x + r * 0.42, y - r * 1.22, x + r * 0.42, y - r * 0.75], GOLD);
+    const ratio = Math.max(0, enemy.hp / enemy.maxHp);
+    d.rect(x - r, y - r - 9, r * 2, 5, 2.5, '#4e5d5490');
+    d.rect(x - r, y - r - 9, Math.max(2, r * 2 * ratio), 5, 2.5,
+      ratio > 0.5 ? '#7cc26e' : ratio > 0.25 ? '#e2b04e' : '#dd6a58');
+    if (enemy.boss) d.text('首领', x, y - r - 15, 10, '#8a3f3a', true);
+    if ((this.flash.get(enemy.id) ?? 0) > 0.15) d.ellipse(x, y, r * 1.02, r * 0.92, '#ffffff');
+  }
+
   private field() {
     const d = this.draw;
     const state = this.session.state;
@@ -136,6 +182,8 @@ export class GameView {
       d.poly([x - 24, 376, x, 357, x + 24, 376], '#9d5944');
       d.rect(x - 4, 382, 8, 13, 3, GOLD);
     }
+    if (this.homeFlash > 0.1) for (let lane = 0; lane < 3; lane++)
+      d.rect(laneX(lane) - 20, 372, 40, 25, 7, '#d96a5a');
     for (const x of [27, 133, 252, 362]) for (let i = 0; i < 5; i++) {
       const y = 161 + i * 51 + x % 7;
       d.ellipse(x, y + 9, 8, 3, '#27422438');
@@ -147,31 +195,29 @@ export class GameView {
       const unit = state.field[i];
       if (unit) this.cat(unit, laneX(i % 3) + (i < 3 ? -17 : 17), 315 + 29 * Math.floor(i / 3), 22);
     }
-    for (const enemy of state.enemies) {
-      const x = laneX(enemy.lane);
-      const y = enemyY(enemy.y);
-      const r = enemy.boss ? 16 : enemy.tough ? 12 : 10;
-      const color = enemy.slow > 0 ? '#73b8d1' : enemy.boss ? '#ad6478' : enemy.tough ? '#8f73a0' : '#678477';
-      d.ellipse(x, y + r * 0.65, r * 1.2, 4, '#182c3250');
-      d.ellipse(x, y, r, r * 0.83, INK);
-      d.ellipse(x, y - 1, r - 1.4, r * 0.75, color);
-      d.ellipse(x - r * 0.36, y, 1.6, 2.4, PAPER);
-      d.ellipse(x + r * 0.36, y, 1.6, 2.4, PAPER);
-      d.rect(x - r, y - r - 6, r * 2, 4, 2, INK);
-      d.rect(x - r, y - r - 6, r * 2 * enemy.hp / enemy.maxHp, 4, 2, GOLD);
-      if (enemy.boss) d.text('首领', x, y - r - 14, 10, INK, true);
-    }
+    for (const enemy of state.enemies) this.drawEnemy(enemy);
     for (const effect of this.session.effects) {
       const x = laneX(effect.lane), y = enemyY(effect.y);
+      const ratio = Math.max(0, Math.min(1, effect.life / effect.max));
       if (effect.kind === 'shot') {
         const px = laneX(effect.from % 3) + (effect.from < 3 ? -17 : 17);
         const py = effect.from < 3 ? 315 : 344;
-        const progress = 1 - effect.life / 0.24;
-        d.line(px, py, x, y, 1, '#fff0bc80');
-        d.ellipse(px + (x - px) * progress, py + (y - py) * progress, 4, 4, GOLD);
+        const progress = 1 - ratio;
+        d.line(px + (x - px) * progress, py + (y - py) * progress, x, y, 1.5, game.TYPES[effect.type].color);
+        d.ellipse(px + (x - px) * progress, py + (y - py) * progress, 2.4 + effect.tier * 0.9,
+          2.4 + effect.tier * 0.9, GOLD);
+      } else if (effect.kind === 'hit') {
+        this.outlined(String(Math.round(effect.amount)), x, y - (1 - ratio) * 15, effect.boss ? 13 : 11,
+          effect.boss ? '#b3473e' : '#d96a4d');
+      } else if (effect.kind === 'pop') {
+        for (let i = 0; i < 7; i++) {
+          const angle = i / 7 * Math.PI * 2, distance = (1 - ratio) * 14;
+          d.ellipse(x + Math.cos(angle) * distance, y + Math.sin(angle) * distance, 2.2, 2.2,
+            effect.boss ? '#f4cf6a' : '#ffe6a1');
+        }
+        this.outlined('+' + (effect.boss ? 12 : 3), x, y - 10 - (1 - ratio) * 12, 11, '#c9922e');
       } else {
-        const color = effect.kind === 'leak' ? '#c96656' : PAPER;
-        for (const side of [-1, 1]) d.ellipse(x + side * (16 - effect.life * 44), y - 5, 2.5, 2.5, color);
+        d.ellipse(x, y, 8 + (1 - ratio) * 14, 8 + (1 - ratio) * 14, '#d96a5a');
       }
     }
     const badge = state.phase === 'battle' ? '防守中' : state.phase === 'ready' ? '布阵阶段'
@@ -210,6 +256,26 @@ export class GameView {
     if (state.stats.merges > this.lastMerges) this.mergePulse = 0.5;
     this.lastMerges = state.stats.merges;
     this.mergePulse = Math.max(0, this.mergePulse - dt);
+    if (dt > 0) {
+      for (const [id, value] of this.flash) {
+        const next = value - dt;
+        if (next <= 0) this.flash.delete(id); else this.flash.set(id, next);
+      }
+      this.homeFlash = Math.max(0, this.homeFlash - dt);
+      this.bossTimer = Math.max(0, this.bossTimer - dt);
+      for (const effect of session.effects) {
+        if (effect.kind === 'hit') this.flash.set(effect.id, 0.3);
+        if (effect.kind === 'leak') this.homeFlash = 0.45;
+      }
+    }
+    if (state.wave !== this.bannerWave) {
+      this.bannerWave = state.wave;
+      this.bossSeen = false;
+    }
+    if (state.phase === 'battle' && !this.bossSeen && state.enemies.some(enemy => enemy.boss)) {
+      this.bossSeen = true;
+      this.bossTimer = 1.6;
+    }
     this.hits = [];
     d.rect(0, 0, WIDTH, HEIGHT, 0, '#edf0dc');
     d.rect(0, 0, WIDTH, 119, 0, '#253f35');
@@ -223,6 +289,13 @@ export class GameView {
     d.text(`第 ${state.wave}/${game.MAX_WAVE} 波`, 361, 87, 13, PAPER, true, 'right');
     d.rect(17, 109, 356, 4, 2, '#567260');
     d.rect(17, 109, 356 * (state.wave - (state.phase === 'ready' ? 1 : 0)) / game.MAX_WAVE, 4, 2, GOLD);
+    if (state.phase !== 'won' && state.phase !== 'lost') {
+      const previewWave = state.phase === 'ready' ? state.wave : Math.min(game.MAX_WAVE, state.wave + 1);
+      const composition = game.waveComposition(previewWave);
+      d.text(`${state.phase === 'ready' ? '本波' : '下一波'}：敌人 ×${composition.count}` +
+        (composition.tough ? ` · 精锐 ×${composition.tough}` : '') + (composition.boss ? ' · 首领!' : ''),
+        195, 123, 10, SUB, true);
+    }
     this.field();
 
     const selected = session.selected && game.getUnit(state, session.selected);
@@ -249,6 +322,13 @@ export class GameView {
     if (session.rewards.mode !== 'disabled' && game.adAllowed(state, 'prep')) {
       const ad = session.rewards.mode === 'mock' ? '模拟补给 +20' : '激励视频 +20';
       this.button(ad, 252, 705, 122, 36, () => void session.reward('prep'));
+    }
+    if (this.bossTimer > 0) {
+      const pulse = 1 + Math.sin(this.bossTimer * 14) * 0.04;
+      const width = 200 * pulse, height = 44 * pulse;
+      d.rect(195 - width / 2, 180 - height / 2 + 3, width, height, 13, '#1c302a66');
+      d.rect(195 - width / 2, 180 - height / 2, width, height, 13, '#2c4a3c');
+      d.text('首领出现了！', 195, 180, 18, '#ffe9b8', true);
     }
     if (session.panel) this.overlay();
   }

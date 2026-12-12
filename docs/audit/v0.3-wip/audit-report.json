@@ -1,0 +1,29 @@
+{
+  "viewports": [
+    {
+      "viewport": "360x640",
+      "fps_2s_probe": 59.5,
+      "heap_mb": 10,
+      "wave1_cleared": true,
+      "wave2_started": true
+    },
+    {
+      "viewport": "390x844",
+      "fps_2s_probe": 60.0,
+      "heap_mb": 10,
+      "wave1_cleared": true,
+      "wave2_started": true
+    },
+    {
+      "viewport": "430x932",
+      "fps_2s_probe": 60.0,
+      "heap_mb": 10,
+      "wave1_cleared": true,
+      "wave2_started": true
+    }
+  ],
+  "console_errors": [],
+  "states": [],
+  "generated": "2026-12-04 18:50:16",
+  "chromium": "/home/LIUCHANG/.cache/ms-playwright/chromium-1255/chrome-linux64/chrome"
+}

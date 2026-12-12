@@ -1,4 +1,4 @@
-# 猫猫守卫战 · CatGuard V0.2
+# 猫猫守卫战 · CatGuard V0.3
 
 原创竖屏二合塔防。合成同类同级猫咪，在三条路线布阵，守完每张地图的 10 波敌人。三张地图共 30 波，五种猫咪各三级。击败首领和释放敌人会影响金币与家园生命，布偶猫可以为相邻队友提供攻击增益。
 
@@ -39,4 +39,4 @@ CHROMIUM_PATH=/path/to/chromium python tests/platform_browser.py
 | `skills/` | 项目已有的拆解和 IAA 方法 |
 | `docs/` | 玩法简报、测试证据、许可和提审状态 |
 
-V0.1 由 Git 标签 `v0.1.0` 保留，V0.2 继续读取其已有存档。[设计与开源选型](docs/DESIGN.md) · [V0.2 验收](docs/QA-V02.md) · [变更日志](CHANGELOG.md) · [资源许可](docs/ASSETS.md)
+V0.1（`v0.1.0`）与 V0.2（`v0.2.0`）由 Git 标签保留，新版本继续读取其已有存档。V0.3 数值与表现层变更见 [数值报告](docs/balance-v03-report.md)。[设计与开源选型](docs/DESIGN.md) · [V0.2 验收](docs/QA-V02.md) · [Skills 验证记录](docs/skill-methods.md) · [变更日志](CHANGELOG.md) · [资源许可](docs/ASSETS.md)

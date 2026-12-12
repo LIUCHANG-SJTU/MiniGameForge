@@ -1,4 +1,4 @@
-export { TYPES, STAGES, waveReward } from './config';
+export { TYPES, STAGES, RULES, waveReward } from './config';
 import { RULES, STAGES, TYPES, waveReward } from './config';
 
 export const COST = RULES.summonCost;
@@ -11,8 +11,17 @@ export type RewardKind = 'bonus' | 'prep' | 'revive';
 export type Unit = { type: number; tier: number; cd: number };
 type Spawn = { at: number; lane: number; hp: number; maxHp: number; speed: number; boss: boolean; tough: boolean };
 export type Enemy = Spawn & { id: number; y: number; slow: number };
-export type Effect = { kind: 'shot'; lane: number; y: number; from: number; type: number } |
-  { kind: 'pop' | 'leak'; lane: number; y: number };
+export type Effect = { kind: 'shot'; lane: number; y: number; from: number; type: number; tier: number } |
+  { kind: 'hit'; lane: number; y: number; amount: number; boss: boolean; id: number } |
+  { kind: 'pop'; lane: number; y: number; boss: boolean; tough: boolean } |
+  { kind: 'leak'; lane: number; y: number };
+
+/** Read-only wave composition used by both UIs to preview the next wave. */
+export function waveComposition(wave: number) {
+  const waveRules = RULES.wave;
+  const count = waveRules.baseCount + wave * waveRules.countIncrement;
+  return { count, tough: Math.floor(count / waveRules.toughEvery), boss: wave % waveRules.bossEvery === 0 };
+}
 
 export interface State {
   version: number;
@@ -124,9 +133,10 @@ export function start(state: State) {
   for (const cat of state.field) if (cat) cat.cd = 0;
   const wave = RULES.wave;
   const stage = STAGES[state.stage];
-  const count = wave.baseCount + state.wave * wave.countIncrement;
+  const composition = waveComposition(state.wave);
+  const count = composition.count;
   for (let i = 0; i < count; i++) {
-    const boss = state.wave % wave.bossEvery === 0 && i === count - 1;
+    const boss = composition.boss && i === count - 1;
     const tough = (i + 1) % wave.toughEvery === 0;
     const hp = (wave.baseHp + state.wave * wave.hpIncrement) * (boss ? wave.bossHp : tough ? wave.toughHp : 1) * stage.hp;
     state.queue.push({
@@ -143,14 +153,19 @@ function effect(state: State, fx: Effect) {
   if (state.fx.length > 120) state.fx.shift();
 }
 
-function damage(state: State, enemy: Enemy, amount: number) {
+function damage(state: State, enemy: Enemy, amount: number, showNumber = true) {
   if (enemy.hp <= 0) return;
   enemy.hp -= amount;
-  if (enemy.hp > 0) return;
+  // fx entries are presentation-only: they never change simulation results and
+  // are stripped before saving. Kept deterministic so replays stay identical.
+  if (enemy.hp > 0) {
+    if (showNumber) effect(state, { kind: 'hit', lane: enemy.lane, y: enemy.y, amount, boss: enemy.boss, id: enemy.id });
+    return;
+  }
   state.coins += enemy.boss ? RULES.reward.boss : RULES.reward.kill;
   state.stats.kills++;
   state.score += enemy.boss ? 100 : 10;
-  effect(state, { kind: 'pop', lane: enemy.lane, y: enemy.y });
+  effect(state, { kind: 'pop', lane: enemy.lane, y: enemy.y, boss: enemy.boss, tough: enemy.tough });
 }
 
 export function adjacentBuff(state: State, index: number) {
@@ -194,13 +209,13 @@ export function step(state: State, seconds: number) {
     cat.cd = type.rate;
     damage(state, target, amount);
     if (cat.type === 1) target.slow = RULES.slowDuration;
-    if (cat.type === 2 && targets[1]) damage(state, targets[1], amount * RULES.pierceDamage);
+    if (cat.type === 2 && targets[1]) damage(state, targets[1], amount * RULES.pierceDamage, false);
     if (cat.type === 3) for (const enemy of state.enemies) {
       if (enemy !== target && Math.abs(enemy.lane - lane) <= 1 && Math.abs(enemy.y - target.y) < RULES.splashRange) {
-        damage(state, enemy, amount * RULES.splashDamage);
+        damage(state, enemy, amount * RULES.splashDamage, false);
       }
     }
-    effect(state, { kind: 'shot', lane, y: target.y, from: index, type: cat.type });
+    effect(state, { kind: 'shot', lane, y: target.y, from: index, type: cat.type, tier: cat.tier });
   }
   state.enemies = state.enemies.filter(enemy => enemy.hp > 0);
   if (state.hearts <= 0) {
